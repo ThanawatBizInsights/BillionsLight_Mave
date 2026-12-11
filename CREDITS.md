@@ -1,0 +1,13 @@
+# Credits & licences
+
+| Item | Source | Licence / right to use |
+|---|---|---|
+| CHANG logo, CHANG RCBO BRO-16/20/32 and BCH-115 product photos | supplied by BILLIONSLIGHT (official CHANG distributor) | used with the client's rights; logos unmodified |
+| BILLIONSLIGHT logo | supplied by BILLIONSLIGHT | client's own mark |
+| Thai voice-over | ElevenLabs, voice "Mr.Phonradej – Clear, Natural", model eleven_v4, generated on the client's ElevenLabs Creator plan | commercial use permitted on paid plans per ElevenLabs terms |
+| Music & sound effects | original, synthesised in code (`src/audio/score.py`) with Lemo-Opuscar `core/audio` (pluck.py, sfx.py) | MIT code; output is the client's own |
+| 3D world, mascot, animation | original procedural code in `src/` | client's own |
+| Tilt-shift post-processing `src/lib/tiltpost.js` | Lemo-Opuscar `styles/tilt-shift/demo/post.js` | MIT |
+| three.js | three.js authors | MIT |
+| Fonts Prompt, Noto Sans Thai | Google Fonts | SIL Open Font License 1.1 (`src/assets/fonts/OFL-*.txt`) |
+| Rendering pipeline | Lemo-Opuscar (lemomo-ai/lemo-opuscar) | MIT code; films made with it belong to their makers |

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>BILLIONSLIGHT × CHANG RCBO — production pages</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face { font-family: 'Prompt'; font-weight: 700; src: url(assets/fonts/Prompt-Bold.ttf); }
+@font-face { font-family: 'Prompt'; font-weight: 800; src: url(assets/fonts/Prompt-ExtraBold.ttf); }
+@font-face { font-family: 'Prompt'; font-weight: 600; src: url(assets/fonts/Prompt-SemiBold.ttf); }
+@font-face { font-family: 'Noto Sans Thai'; font-weight: 100 900; src: url(assets/fonts/NotoSansThai-VF.ttf); }
+html, body { margin: 0; overflow: hidden; background: #eaf1fb; font-family: 'Noto Sans Thai', sans-serif; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; }
+#ui { position: absolute; inset: 0; z-index: 1; }
+#ov { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.card { position: absolute; border-radius: 22px; background: linear-gradient(180deg, #ffffff 0%, #dfe9f8 100%); box-shadow: 0 6px 24px rgba(20,40,90,.12); }
+.lab { position: absolute; background: rgba(255,255,255,.88); padding: 6px 14px 8px; border-radius: 14px; font-family: 'Prompt'; font-weight: 700; color: #1d3470; font-size: 26px; }
+.lab small { display: block; font-family: 'Noto Sans Thai'; font-weight: 500; font-size: 17px; color: #5a6a8c; letter-spacing: .04em; }
+.hdr { position: absolute; left: 40px; top: 26px; font-family: 'Prompt'; font-weight: 800; font-size: 44px; color: #1d3470; }
+.hdr span { color: #f8662c; }
+.sub { position: absolute; left: 42px; top: 88px; font-size: 20px; color: #44557a; font-weight: 500; }
+.logo { position: absolute; right: 40px; top: 30px; height: 70px; }
+.sw { display: inline-block; width: 22px; height: 22px; border-radius: 6px; vertical-align: -5px; margin: 0 6px 0 16px; border: 1px solid rgba(0,0,0,.15); }
+.foot { position: absolute; left: 40px; bottom: 22px; font-size: 18px; color: #44557a; font-weight: 500; }
+</style></head>
+<body><div id="ui"></div><canvas id="gl"></canvas><div id="ov"></div>
+<script type="module">
+const MODE = new URLSearchParams(location.search).get('mode') || 'film';
+if (MODE === 'sheet' || MODE === 'poses') await import('./charsheet.js'); else await import('./film.js');
+</script></body></html>

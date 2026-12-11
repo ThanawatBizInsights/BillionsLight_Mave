@@ -1,0 +1,4436 @@
+[
+ {
+  "id": "hpwz5sCZ83n3LnatMAst",
+  "status": "completed",
+  "prompt": "[curious] รู้หรือไม่ครับ? [excited] เบรกเกอร์ที่บ้านคุณ อาจไม่ได้ป้องกันไฟดูด!",
+  "duration_secs": 4.32,
+  "words": [
+   {
+    "text": "[curious]",
+    "type": "word",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "รู้",
+    "type": "word",
+    "start": 0.14,
+    "end": 0.24
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.28
+   },
+   {
+    "text": "รื",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.36
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.4
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.6
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "text": "บ?",
+    "type": "word",
+    "start": 0.72,
+    "end": 1
+   },
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.264
+   },
+   {
+    "text": "เบ",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "เก",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.64
+   },
+   {
+    "text": "ร์",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.72
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 1.72,
+    "end": 1.84
+   },
+   {
+    "text": "บ้า",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "คุ",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "ณ",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.64
+   },
+   {
+    "text": "อา",
+    "type": "word",
+    "start": 2.76,
+    "end": 2.84
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2.84,
+    "end": 2.88
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 2.88,
+    "end": 3
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 3,
+    "end": 3.12
+   },
+   {
+    "text": "ป้",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.253
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 3.253,
+    "end": 3.307
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 3.307,
+    "end": 3.36
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.48,
+    "end": 3.52
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.76
+   },
+   {
+    "text": "ดู",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "text": "ด!",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.4
+   }
+  ]
+ },
+ {
+  "id": "qht9E11ebznKeqTAeLvA",
+  "status": "completed",
+  "prompt": "[curious] รู้หรือไม่ครับ? [excited] เบรกเกอร์ที่บ้านคุณ อาจไม่ได้ป้องกันไฟดูด!",
+  "duration_secs": 4.16,
+  "words": [
+   {
+    "text": "[curious]",
+    "type": "word",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "รู้",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.28
+   },
+   {
+    "text": "รื",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.36
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.4
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.6
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "text": "บ?",
+    "type": "word",
+    "start": 0.72,
+    "end": 1
+   },
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.253
+   },
+   {
+    "text": "เบ",
+    "type": "word",
+    "start": 1.267,
+    "end": 1.28
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "เก",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.56
+   },
+   {
+    "text": "ร์",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.76
+   },
+   {
+    "text": "บ้า",
+    "type": "word",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "คุ",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "text": "ณ",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.48
+   },
+   {
+    "text": "อา",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.667
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2.667,
+    "end": 2.72
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 2.88,
+    "end": 3
+   },
+   {
+    "text": "ป้",
+    "type": "word",
+    "start": 3,
+    "end": 3.093
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 3.093,
+    "end": 3.147
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 3.147,
+    "end": 3.2
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.36
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "ดู",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.84
+   },
+   {
+    "text": "ด!",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.24
+   }
+  ]
+ },
+ {
+  "id": "JnpwR19ROnmhk2qwG78n",
+  "status": "completed",
+  "prompt": "[warmly] เบรกเกอร์ธรรมดา ป้องกันไฟเกินและไฟฟ้าลัดวงจร แต่ไม่ได้ออกแบบมาเพื่อตรวจจับไฟรั่วครับ",
+  "duration_secs": 6.64,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.14
+   },
+   {
+    "text": "เบ",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "เก",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.52
+   },
+   {
+    "text": "ร์",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.64
+   },
+   {
+    "text": "ธ",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.733
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 0.733,
+    "end": 0.827
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 0.827,
+    "end": 0.92
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.92,
+    "end": 1.013
+   },
+   {
+    "text": "ดา",
+    "type": "word",
+    "start": 1.013,
+    "end": 1.2
+   },
+   {
+    "text": "ป้",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.653
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 1.653,
+    "end": 1.707
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.707,
+    "end": 1.76
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.88
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "เกิ",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.4
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "และ",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "ฟ้า",
+    "type": "word",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "ลั",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.72
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 3.72,
+    "end": 4
+   },
+   {
+    "text": "แต่",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 4.2,
+    "end": 4.32
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 4.44,
+    "end": 4.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "text": "แบ",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.8
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "มา",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "text": "เพื่",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.16
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.16,
+    "end": 5.2
+   },
+   {
+    "text": "ต",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.26
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 5.26,
+    "end": 5.32
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 5.32,
+    "end": 5.38
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 5.38,
+    "end": 5.44
+   },
+   {
+    "text": "จั",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 5.56,
+    "end": 5.6
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "text": "รั่",
+    "type": "word",
+    "start": 5.84,
+    "end": 6.027
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 6.027,
+    "end": 6.08
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.12
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 6.12,
+    "end": 6.24
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.64
+   }
+  ]
+ },
+ {
+  "id": "5xEAjQVKfwQoohCFZpyu",
+  "status": "completed",
+  "prompt": "[warmly] เบรกเกอร์ธรรมดา ป้องกันไฟเกินและไฟฟ้าลัดวงจร แต่ไม่ได้ออกแบบมาเพื่อตรวจจับไฟรั่วครับ",
+  "duration_secs": 6.64,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.14
+   },
+   {
+    "text": "เบ",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.24
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "เก",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.52
+   },
+   {
+    "text": "ร์",
+    "type": "word",
+    "start": 0.52,
+    "end": 1
+   },
+   {
+    "text": "ธ",
+    "type": "word",
+    "start": 1,
+    "end": 1.073
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 1.073,
+    "end": 1.147
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 1.147,
+    "end": 1.22
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 1.22,
+    "end": 1.293
+   },
+   {
+    "text": "ดา",
+    "type": "word",
+    "start": 1.293,
+    "end": 1.44
+   },
+   {
+    "text": "ป้",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.627
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 1.627,
+    "end": 1.653
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.653,
+    "end": 1.68
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "เกิ",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.4
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "และ",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "ฟ้า",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "ลั",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 3.16,
+    "end": 3.2
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.72
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 3.72,
+    "end": 4
+   },
+   {
+    "text": "แต่",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 4.2,
+    "end": 4.32
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 4.44,
+    "end": 4.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "text": "แบ",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.8
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "มา",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "text": "เพื่",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.16
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.16,
+    "end": 5.2
+   },
+   {
+    "text": "ต",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.26
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 5.26,
+    "end": 5.32
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 5.32,
+    "end": 5.38
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 5.38,
+    "end": 5.44
+   },
+   {
+    "text": "จั",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 5.56,
+    "end": 5.6
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.76
+   },
+   {
+    "text": "รั่",
+    "type": "word",
+    "start": 5.76,
+    "end": 5.947
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 5.947,
+    "end": 6
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 6,
+    "end": 6.08
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.24
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.64
+   }
+  ]
+ },
+ {
+  "id": "4OJmcp23ae1P0PNPQzS7",
+  "status": "completed",
+  "prompt": "[excited] ส่วน RCBO จากช้าง เพิ่มการตรวจจับไฟรั่ว ช่วยลดความเสี่ยงจากไฟดูดได้อีกด้วย!",
+  "duration_secs": 5.84,
+  "words": [
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "ส่",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.28
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.32
+   },
+   {
+    "text": "RCBO",
+    "type": "word",
+    "start": 0.48,
+    "end": 1
+   },
+   {
+    "text": "จา",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.2
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "ช้า",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "เพิ่",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "กา",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "ต",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.44
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.48
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.52
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "text": "จั",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.68
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "text": "รั่",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.307
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.307,
+    "end": 3.44
+   },
+   {
+    "text": "ช่",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.627
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.627,
+    "end": 3.653
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 3.653,
+    "end": 3.68
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 3.84,
+    "end": 3.9
+   },
+   {
+    "text": "วา",
+    "type": "word",
+    "start": 3.9,
+    "end": 4.02
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 4.02,
+    "end": 4.08
+   },
+   {
+    "text": "เสี่",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 4.2,
+    "end": 4.24
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "จา",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.427
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 4.427,
+    "end": 4.48
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.64
+   },
+   {
+    "text": "ดู",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.8
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 4.88,
+    "end": 5
+   },
+   {
+    "text": "อี",
+    "type": "word",
+    "start": 5,
+    "end": 5.12
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.16
+   },
+   {
+    "text": "ด้",
+    "type": "word",
+    "start": 5.16,
+    "end": 5.28
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.4
+   },
+   {
+    "text": "ย!",
+    "type": "word",
+    "start": 5.4,
+    "end": 5.84
+   }
+  ]
+ },
+ {
+  "id": "BasHGRzsCvNT0gEgrLhy",
+  "status": "completed",
+  "prompt": "[excited] ส่วน RCBO จากช้าง เพิ่มการตรวจจับไฟรั่ว ช่วยลดความเสี่ยงจากไฟดูดได้อีกด้วย!",
+  "duration_secs": 5.92,
+  "words": [
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "ส่",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.28
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.32
+   },
+   {
+    "text": "RCBO",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.04
+   },
+   {
+    "text": "จา",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "ช้า",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "เพิ่",
+    "type": "word",
+    "start": 2,
+    "end": 2.187
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 2.187,
+    "end": 2.24
+   },
+   {
+    "text": "กา",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "ต",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.52
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.6
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2.6,
+    "end": 2.64
+   },
+   {
+    "text": "จั",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 2.76,
+    "end": 2.8
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "รั่",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.6
+   },
+   {
+    "text": "ช่",
+    "type": "word",
+    "start": 3.64,
+    "end": 3.733
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.733,
+    "end": 3.787
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 3.787,
+    "end": 3.84
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 3.84,
+    "end": 3.92
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 3.92,
+    "end": 4
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 4,
+    "end": 4.04
+   },
+   {
+    "text": "วา",
+    "type": "word",
+    "start": 4.04,
+    "end": 4.12
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 4.12,
+    "end": 4.16
+   },
+   {
+    "text": "เสี่",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.373
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 4.373,
+    "end": 4.427
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 4.427,
+    "end": 4.48
+   },
+   {
+    "text": "จา",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.587
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 4.587,
+    "end": 4.64
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.8
+   },
+   {
+    "text": "ดู",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.04
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.16
+   },
+   {
+    "text": "อี",
+    "type": "word",
+    "start": 5.16,
+    "end": 5.28
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.36
+   },
+   {
+    "text": "ด้",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.56
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 5.56,
+    "end": 5.62
+   },
+   {
+    "text": "ย!",
+    "type": "word",
+    "start": 5.62,
+    "end": 6
+   }
+  ]
+ },
+ {
+  "id": "eRXmZdYcjtMCA9fTrWIC",
+  "status": "completed",
+  "prompt": "[warmly] เมื่อไฟรั่วถึงระดับที่กำหนด RCBO จะตัดวงจรอัตโนมัติ ช่วยเพิ่มความปลอดภัย",
+  "duration_secs": 6.32,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.128
+   },
+   {
+    "text": "เมื่",
+    "type": "word",
+    "start": 0.144,
+    "end": 0.2
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "รั่",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "ถึ",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.92
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "ระ",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "ดั",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.16
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "กำ",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.552
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.552,
+    "end": 1.648
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 1.648,
+    "end": 1.744
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 1.744,
+    "end": 1.84
+   },
+   {
+    "text": "RCBO",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.88
+   },
+   {
+    "text": "จะ",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "ตั",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.52
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "อั",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.8
+   },
+   {
+    "text": "ต",
+    "type": "word",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "โน",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.08
+   },
+   {
+    "text": "มั",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "text": "ติ",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.64
+   },
+   {
+    "text": "ช่",
+    "type": "word",
+    "start": 4.68,
+    "end": 4.773
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 4.773,
+    "end": 4.827
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 4.827,
+    "end": 4.88
+   },
+   {
+    "text": "เพิ่",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.18
+   },
+   {
+    "text": "วา",
+    "type": "word",
+    "start": 5.18,
+    "end": 5.3
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 5.3,
+    "end": 5.36
+   },
+   {
+    "text": "ป",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.42
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 5.42,
+    "end": 5.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.48,
+    "end": 5.54
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 5.54,
+    "end": 5.6
+   },
+   {
+    "text": "ภั",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.88
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 5.88,
+    "end": 6.32
+   }
+  ]
+ },
+ {
+  "id": "fvC3qqsIqUPdfPhv76Gr",
+  "status": "completed",
+  "prompt": "[curious] แล้วจะเลือกกี่แอมป์ดี? [excited] มาดูตัวอย่างกันครับ!",
+  "duration_secs": 3.04,
+  "words": [
+   {
+    "text": "[curious]",
+    "type": "word",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "แล้",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "จะ",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "เลื",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.6
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.64
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.68
+   },
+   {
+    "text": "กี่",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.88
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.88,
+    "end": 1
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 1,
+    "end": 1.04
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "ดี?",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.787
+   },
+   {
+    "text": "มา",
+    "type": "word",
+    "start": 1.813,
+    "end": 1.84
+   },
+   {
+    "text": "ดู",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "ตั",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.12
+   },
+   {
+    "text": "ย่า",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.213
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.213,
+    "end": 2.24
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.36
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.4
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "บ!",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.04
+   }
+  ]
+ },
+ {
+  "id": "U0PdTbnaJobmm2sqKZy2",
+  "status": "completed",
+  "prompt": "[curious] แล้วจะเลือกกี่แอมป์ดี? [excited] มาดูตัวอย่างกันครับ!",
+  "duration_secs": 2.96,
+  "words": [
+   {
+    "text": "[curious]",
+    "type": "word",
+    "start": 0,
+    "end": 0.064
+   },
+   {
+    "text": "แล้",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.24
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "จะ",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "เลื",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.56
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.6
+   },
+   {
+    "text": "กี่",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.72
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.013
+   },
+   {
+    "text": "ดี?",
+    "type": "word",
+    "start": 1.013,
+    "end": 1.4
+   },
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.707
+   },
+   {
+    "text": "มา",
+    "type": "word",
+    "start": 1.733,
+    "end": 1.76
+   },
+   {
+    "text": "ดู",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "ตั",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.12
+   },
+   {
+    "text": "ย่า",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.213
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.213,
+    "end": 2.24
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.36
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.4
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.44
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.56
+   },
+   {
+    "text": "บ!",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.96
+   }
+  ]
+ },
+ {
+  "id": "k78O85tlKrbcDXdXaxCI",
+  "status": "completed",
+  "prompt": "[warmly] 16 แอมป์ สำหรับวงจรทั่วไปที่ใช้กระแสไม่สูง เช่น ทีวี พัดลม และคอมพิวเตอร์",
+  "duration_secs": 7.44,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "16",
+    "type": "word",
+    "start": 0.133,
+    "end": 0.64
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.06
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 1.06,
+    "end": 1.12
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "สำ",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.88
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 1.88,
+    "end": 1.96
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 1.96,
+    "end": 2
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2,
+    "end": 2.12
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.24
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "ทั่",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.587
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.587,
+    "end": 2.64
+   },
+   {
+    "text": "ไป",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.96
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "ใช้",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.4
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "ระ",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.52
+   },
+   {
+    "text": "แส",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.84
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 3.84,
+    "end": 4
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 4,
+    "end": 4.16
+   },
+   {
+    "text": "เช่",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 4.6,
+    "end": 4.72
+   },
+   {
+    "text": "ที",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.12
+   },
+   {
+    "text": "วี",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.44
+   },
+   {
+    "text": "พั",
+    "type": "word",
+    "start": 5.68,
+    "end": 5.84
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 5.92,
+    "end": 6.04
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 6.04,
+    "end": 6.16
+   },
+   {
+    "text": "และ",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.56
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 6.56,
+    "end": 6.613
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 6.613,
+    "end": 6.667
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 6.667,
+    "end": 6.72
+   },
+   {
+    "text": "พิ",
+    "type": "word",
+    "start": 6.72,
+    "end": 6.8
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 6.8,
+    "end": 6.88
+   },
+   {
+    "text": "เต",
+    "type": "word",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "ร์",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.52
+   }
+  ]
+ },
+ {
+  "id": "0j8q8whkUMv4LvJCaUQ1",
+  "status": "completed",
+  "prompt": "[warmly] 16 แอมป์ สำหรับวงจรทั่วไปที่ใช้กระแสไม่สูง เช่น ทีวี พัดลม และคอมพิวเตอร์",
+  "duration_secs": 7.52,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.12
+   },
+   {
+    "text": "16",
+    "type": "word",
+    "start": 0.133,
+    "end": 0.56
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 1.14,
+    "end": 1.2
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "สำ",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.92,
+    "end": 1.96
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 1.96,
+    "end": 2.04
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.2,
+    "end": 2.32
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "ทั่",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.667
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 2.667,
+    "end": 2.72
+   },
+   {
+    "text": "ไป",
+    "type": "word",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "ใช้",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "ระ",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "แส",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.68
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.08
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "text": "เช่",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.76
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 4.76,
+    "end": 4.88
+   },
+   {
+    "text": "ที",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.2
+   },
+   {
+    "text": "วี",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.52
+   },
+   {
+    "text": "พั",
+    "type": "word",
+    "start": 5.76,
+    "end": 5.94
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 5.94,
+    "end": 6
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 6,
+    "end": 6.12
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 6.12,
+    "end": 6.24
+   },
+   {
+    "text": "และ",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 6.64,
+    "end": 6.693
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 6.693,
+    "end": 6.747
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 6.747,
+    "end": 6.8
+   },
+   {
+    "text": "พิ",
+    "type": "word",
+    "start": 6.8,
+    "end": 6.907
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 6.907,
+    "end": 6.96
+   },
+   {
+    "text": "เต",
+    "type": "word",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "ร์",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.6
+   }
+  ]
+ },
+ {
+  "id": "yYd0mA6TpDAwdFdUVDMW",
+  "status": "completed",
+  "prompt": "[warmly] 20 แอมป์ สำหรับวงจรที่ใช้กำลังไฟสูงขึ้น เช่น ไมโครเวฟ หรือเครื่องทำน้ำอุ่นบางรุ่น",
+  "duration_secs": 6.88,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "text": "20",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.68
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.12
+   },
+   {
+    "text": "สำ",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.32
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.4
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.56
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 1.84,
+    "end": 2
+   },
+   {
+    "text": "ใช้",
+    "type": "word",
+    "start": 2,
+    "end": 2.24
+   },
+   {
+    "text": "กำ",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "ลั",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.48
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.8
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "ขึ้",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.28
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "เช่",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.96
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.96,
+    "end": 4.16
+   },
+   {
+    "text": "ไม",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "โค",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "เว",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.8
+   },
+   {
+    "text": "ฟ",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.16
+   },
+   {
+    "text": "รื",
+    "type": "word",
+    "start": 5.16,
+    "end": 5.28
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.36
+   },
+   {
+    "text": "เค",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.413
+   },
+   {
+    "text": "รื่",
+    "type": "word",
+    "start": 5.413,
+    "end": 5.52
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.56
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 5.56,
+    "end": 5.6
+   },
+   {
+    "text": "ทำ",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.76
+   },
+   {
+    "text": "น้ำ",
+    "type": "word",
+    "start": 5.76,
+    "end": 6
+   },
+   {
+    "text": "อุ่",
+    "type": "word",
+    "start": 6,
+    "end": 6.12
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 6.12,
+    "end": 6.16
+   },
+   {
+    "text": "บา",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 6.32,
+    "end": 6.4
+   },
+   {
+    "text": "รุ่",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.64
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 6.64,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "id": "YcMT6hqkjTMO1Ucpbaj0",
+  "status": "completed",
+  "prompt": "[warmly] 20 แอมป์ สำหรับวงจรที่ใช้กำลังไฟสูงขึ้น เช่น ไมโครเวฟ หรือเครื่องทำน้ำอุ่นบางรุ่น",
+  "duration_secs": 6.88,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "text": "20",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "text": "สำ",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.4
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.48
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.52
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.76
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "text": "ใช้",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "กำ",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "ลั",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.8
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "ขึ้",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.68
+   },
+   {
+    "text": "เช่",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.96,
+    "end": 4.08
+   },
+   {
+    "text": "ไม",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "โค",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "เว",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.8
+   },
+   {
+    "text": "ฟ",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.24
+   },
+   {
+    "text": "รื",
+    "type": "word",
+    "start": 5.24,
+    "end": 5.32
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.32,
+    "end": 5.36
+   },
+   {
+    "text": "เค",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.467
+   },
+   {
+    "text": "รื่",
+    "type": "word",
+    "start": 5.467,
+    "end": 5.6
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.64
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 5.64,
+    "end": 5.68
+   },
+   {
+    "text": "ทำ",
+    "type": "word",
+    "start": 5.68,
+    "end": 5.84
+   },
+   {
+    "text": "น้ำ",
+    "type": "word",
+    "start": 5.84,
+    "end": 6
+   },
+   {
+    "text": "อุ่",
+    "type": "word",
+    "start": 6,
+    "end": 6.08
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "บา",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.32
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 6.32,
+    "end": 6.4
+   },
+   {
+    "text": "รุ่",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.56
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 6.56,
+    "end": 6.96
+   }
+  ]
+ },
+ {
+  "id": "Eif1ZBhotuVSeWMAKaXa",
+  "status": "completed",
+  "prompt": "[warmly] 32 แอมป์ สำหรับวงจรโหลดสูง เช่น เตาไฟฟ้า หรือเครื่องทำน้ำอุ่นกำลังสูงบางรุ่น",
+  "duration_secs": 6.96,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.133
+   },
+   {
+    "text": "32",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.64
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.92
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.12
+   },
+   {
+    "text": "สำ",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.56
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.8,
+    "end": 1.92
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "โห",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "เช่",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.24
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.24,
+    "end": 3.36
+   },
+   {
+    "text": "เตา",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.08
+   },
+   {
+    "text": "ฟ้า",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.48
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.68
+   },
+   {
+    "text": "รื",
+    "type": "word",
+    "start": 4.68,
+    "end": 4.8
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "เค",
+    "type": "word",
+    "start": 4.88,
+    "end": 4.933
+   },
+   {
+    "text": "รื่",
+    "type": "word",
+    "start": 4.933,
+    "end": 5.04
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.08
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.12
+   },
+   {
+    "text": "ทำ",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.28
+   },
+   {
+    "text": "น้ำ",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "text": "อุ่",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.573
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 5.573,
+    "end": 5.6
+   },
+   {
+    "text": "กำ",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.76
+   },
+   {
+    "text": "ลั",
+    "type": "word",
+    "start": 5.76,
+    "end": 5.92
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 5.92,
+    "end": 6
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 6,
+    "end": 6.16
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "text": "บา",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.48
+   },
+   {
+    "text": "รุ่",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 6.64,
+    "end": 7.04
+   }
+  ]
+ },
+ {
+  "id": "SHRAqDFnN9Kiveb9z6wr",
+  "status": "completed",
+  "prompt": "[warmly] 32 แอมป์ สำหรับวงจรโหลดสูง เช่น เตาไฟฟ้า หรือเครื่องทำน้ำอุ่นกำลังสูงบางรุ่น",
+  "duration_secs": 6.96,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.14
+   },
+   {
+    "text": "32",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.64
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.92
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "text": "สำ",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.64
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.72
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "ว",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.88
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.88,
+    "end": 2
+   },
+   {
+    "text": "จ",
+    "type": "word",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "ร",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "โห",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.72
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "text": "เช่",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "เตา",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "text": "ฟ้า",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.56
+   },
+   {
+    "text": "ห",
+    "type": "word",
+    "start": 4.72,
+    "end": 4.76
+   },
+   {
+    "text": "รื",
+    "type": "word",
+    "start": 4.76,
+    "end": 4.88
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "เค",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.013
+   },
+   {
+    "text": "รื่",
+    "type": "word",
+    "start": 5.013,
+    "end": 5.12
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.16
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 5.16,
+    "end": 5.2
+   },
+   {
+    "text": "ทำ",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.36
+   },
+   {
+    "text": "น้ำ",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.52
+   },
+   {
+    "text": "อุ่",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.6
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.68
+   },
+   {
+    "text": "กำ",
+    "type": "word",
+    "start": 5.68,
+    "end": 5.84
+   },
+   {
+    "text": "ลั",
+    "type": "word",
+    "start": 5.84,
+    "end": 5.96
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 5.96,
+    "end": 6
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 6,
+    "end": 6.16
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "text": "บา",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.48
+   },
+   {
+    "text": "รุ่",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 6.64,
+    "end": 7.04
+   }
+  ]
+ },
+ {
+  "id": "94los14kwLq3rNPVxpv2",
+  "status": "completed",
+  "prompt": "[warmly] แอมป์สูงกว่า ไม่ได้แปลว่าปลอดภัยกว่า เลือกให้เหมาะกับโหลดและสายไฟนะครับ!",
+  "duration_secs": 5.6,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.26
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.26,
+    "end": 0.32
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.373
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 0.373,
+    "end": 0.48
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.64
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "ว่า",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.6
+   },
+   {
+    "text": "แป",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "ว่า",
+    "type": "word",
+    "start": 1.84,
+    "end": 2
+   },
+   {
+    "text": "ป",
+    "type": "word",
+    "start": 2,
+    "end": 2.06
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 2.06,
+    "end": 2.12
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.18
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 2.18,
+    "end": 2.24
+   },
+   {
+    "text": "ภั",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "ว่า",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.88
+   },
+   {
+    "text": "เลื",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 3.48,
+    "end": 3.52
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.56
+   },
+   {
+    "text": "ให้",
+    "type": "word",
+    "start": 3.56,
+    "end": 3.68
+   },
+   {
+    "text": "เห",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.744
+   },
+   {
+    "text": "มาะ",
+    "type": "word",
+    "start": 3.744,
+    "end": 3.84
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 3.84,
+    "end": 4
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 4,
+    "end": 4.08
+   },
+   {
+    "text": "โห",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 4.2,
+    "end": 4.26
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 4.26,
+    "end": 4.32
+   },
+   {
+    "text": "และ",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "สา",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.64
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 4.72,
+    "end": 4.96
+   },
+   {
+    "text": "นะ",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.04
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.08
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.2
+   },
+   {
+    "text": "บ!",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.6
+   }
+  ]
+ },
+ {
+  "id": "UJBIIa9YpuBsS2dyBAvK",
+  "status": "completed",
+  "prompt": "[warmly] แอมป์สูงกว่า ไม่ได้แปลว่าปลอดภัยกว่า เลือกให้เหมาะกับโหลดและสายไฟนะครับ!",
+  "duration_secs": 5.36,
+  "words": [
+   {
+    "text": "[warmly]",
+    "type": "word",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "แอ",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.26
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.26,
+    "end": 0.32
+   },
+   {
+    "text": "ป์",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "สู",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "ว่า",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "ไม่",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "text": "ได้",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.52
+   },
+   {
+    "text": "แป",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.627
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 1.627,
+    "end": 1.68
+   },
+   {
+    "text": "ว่า",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "text": "ป",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "text": "ภั",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.44
+   },
+   {
+    "text": "ว่า",
+    "type": "word",
+    "start": 2.44,
+    "end": 2.8
+   },
+   {
+    "text": "เลื",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.4
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.44
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.48
+   },
+   {
+    "text": "ให้",
+    "type": "word",
+    "start": 3.48,
+    "end": 3.6
+   },
+   {
+    "text": "เห",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.664
+   },
+   {
+    "text": "มาะ",
+    "type": "word",
+    "start": 3.664,
+    "end": 3.76
+   },
+   {
+    "text": "กั",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.88
+   },
+   {
+    "text": "บ",
+    "type": "word",
+    "start": 3.88,
+    "end": 3.92
+   },
+   {
+    "text": "โห",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.04
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 4.04,
+    "end": 4.1
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 4.1,
+    "end": 4.16
+   },
+   {
+    "text": "และ",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.32
+   },
+   {
+    "text": "สา",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "ไฟ",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.8
+   },
+   {
+    "text": "นะ",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "รั",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.12
+   },
+   {
+    "text": "บ!",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.44
+   }
+  ]
+ },
+ {
+  "id": "kyE4vq5O5wr4B0gEjG1x",
+  "status": "completed",
+  "prompt": "[excited] เลือกความปลอดภัย เลือกช้าง RCBO ที่แสงพันล้าน!",
+  "duration_secs": 3.92,
+  "words": [
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "เลื",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.2
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "ค",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.38
+   },
+   {
+    "text": "วา",
+    "type": "word",
+    "start": 0.38,
+    "end": 0.5
+   },
+   {
+    "text": "ม",
+    "type": "word",
+    "start": 0.5,
+    "end": 0.56
+   },
+   {
+    "text": "ป",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.62
+   },
+   {
+    "text": "ล",
+    "type": "word",
+    "start": 0.62,
+    "end": 0.68
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.74
+   },
+   {
+    "text": "ด",
+    "type": "word",
+    "start": 0.74,
+    "end": 0.8
+   },
+   {
+    "text": "ภั",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "text": "ย",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "text": "เลื",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "อ",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.52
+   },
+   {
+    "text": "ก",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "ช้า",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.787
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 1.787,
+    "end": 1.84
+   },
+   {
+    "text": "RCBO",
+    "type": "word",
+    "start": 2,
+    "end": 2.48
+   },
+   {
+    "text": "ที่",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "แส",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.013
+   },
+   {
+    "text": "ง",
+    "type": "word",
+    "start": 3.013,
+    "end": 3.12
+   },
+   {
+    "text": "พั",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.3
+   },
+   {
+    "text": "น",
+    "type": "word",
+    "start": 3.3,
+    "end": 3.36
+   },
+   {
+    "text": "ล้า",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.693
+   },
+   {
+    "text": "น!",
+    "type": "word",
+    "start": 3.693,
+    "end": 4
+   }
+  ]
+ }
+]
