@@ -113,7 +113,7 @@ const add = (html, cls, style, t0, t1, o = {}) => { const d = document.createEle
 // ---------- story ----------
 const ctx = { THREE, camera, world, P, uncle, disc, halo, add, row, shieldSVG, ICON, zapSVG, iconCircle, logoBL };
 const shots = SCENES(ctx);
-for (const s of SUBS) if (s.t0 >= FROM - 0.05) add(`<span>${s.text.replace(/\n/g, '<br>')}</span>`, 'sub', { top: '1405px' }, s.t0, s.t1, { anim: 'fade', sub: true });
+for (const s of SUBS) if (!q.has('cleanstart') || s.t0 >= FROM - 0.05) add(`<span>${s.text.replace(/\n/g, '<br>')}</span>`, 'sub', { top: '1405px' }, s.t0, s.t1, { anim: 'fade', sub: true });
 add(`<span>${DISCLAIMER}</span>`, 'disc', { top: '398px' }, 30.3, 56, { anim: 'fade' });
 
 // ---------- render ----------
