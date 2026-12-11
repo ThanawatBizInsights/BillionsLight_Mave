@@ -4,13 +4,17 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { makePost } from './lib/tiltpost.js';
 import { createMascot } from './mascot.js';
-import { loadBreakers } from './products.js';
 import { buildWorld } from './world.js';
 import { SCENES, SUBS, DISCLAIMER } from './story.js';
+import { makeRCBO, makeBCH } from './breaker3d.js';
+import { DEMO, DEMO_SUBS, DEMO_VOICE } from './story_demo.js';
+import { SYLLABLES } from './voice_timing.js';
 
 const q = new URLSearchParams(location.search);
 const FROM = +(q.get('from') || 0), SLICE = q.has('dur') ? +q.get('dur') : null;
 const W = innerWidth, H = innerHeight, SSAA = +(q.get('ssaa') || 2);
+const UI = W / 1080, CW = 1080, CH = H / UI;          // overlays are laid out on 1080 CSS px and scaled up for a 4K master
+const DEMO_MODE = q.get('mode') === 'demo', STILL = q.get('still');
 const canvas = document.getElementById('gl');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H, false);
@@ -18,8 +22,8 @@ renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.N
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
 const loadImg = src => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
-const [logoBL] = await Promise.all([loadImg('assets/logos/logo_billionslight_official.jpg')]);
-for (const f of ['800 20px Prompt', '700 20px Prompt', '600 20px Prompt', '500 20px "Noto Sans Thai"', '700 20px "Noto Sans Thai"']) await document.fonts.load(f, 'กขค');
+const [logoBL, logoCH] = await Promise.all([loadImg('assets/logos/logo_billionslight_official.jpg'), loadImg('assets/logos/logo_chang_official.jpg')]);
+for (const f of ['500 20px Arimo', '700 20px Arimo', '800 20px Prompt', '700 20px Prompt', '600 20px Prompt', '500 20px "Noto Sans Thai"', '700 20px "Noto Sans Thai"']) await document.fonts.load(f, 'กขค');
 
 // ---------- scene ----------
 const scene = new THREE.Scene();
@@ -33,17 +37,19 @@ const rimBlue = new THREE.DirectionalLight(0x6f95ff, 1.1); rimBlue.position.set(
 const rimOrange = new THREE.DirectionalLight(0xff9a55, 0.9); rimOrange.position.set(12, 6, -8); scene.add(rimOrange);
 
 const world = buildWorld(THREE); scene.add(world.root);
-const BR = await loadBreakers(THREE);
 const uncle = createMascot(THREE, { logoImage: logoBL }); uncle.group.scale.setScalar(0.6); scene.add(uncle.group);
 
-// products used in the film
+// products used in the film: every one is a rebuilt 3D model (breaker3d.js) — separate housing, label, lever, TEST button, screws
+const R = (model, scale) => makeRCBO(THREE, { model, scale, logo: logoCH }), B = scale => makeBCH(THREE, { scale, logo: logoCH });
 const P = {
-  bch: BR.make('BCH-115', { scale: 0.0115 }), rcboHero: BR.make('BRO-20', { scale: 0.021 }),
-  hookBCH: BR.make('BCH-115', { scale: 0.0135 }), hookRCBO: BR.make('BRO-20', { scale: 0.0135 }),
-  l16: BR.make('BRO-16', { scale: 0.016 }), l20: BR.make('BRO-20', { scale: 0.016 }), l32: BR.make('BRO-32', { scale: 0.016 }),
-  d16: BR.make('BRO-16', { scale: 0.019 }), d20: BR.make('BRO-20', { scale: 0.019 }), d32: BR.make('BRO-32', { scale: 0.019 }),
+  bch: B(0.0115), rcboHero: R('BRO-20', 0.021),
+  hookBCH: B(0.0135), hookRCBO: R('BRO-20', 0.0135),
+  l16: R('BRO-16', 0.016), l20: R('BRO-20', 0.016), l32: R('BRO-32', 0.016),
+  d16: R('BRO-16', 0.019), d20: R('BRO-20', 0.019), d32: R('BRO-32', 0.019),
 };
 for (const p of Object.values(P)) scene.add(p);
+// rebuilt 3D RCBO (breaker3d.js): separate housing, label, lever, TEST button, screws
+const rcbo = makeRCBO(THREE, { model: 'BRO-20', scale: 0.021, logo: logoCH }); rcbo.visible = false; scene.add(rcbo);
 // floating halo (under a hovering product) and a small glowing display disc for the per-amp shots
 const halo = new THREE.Group(); scene.add(halo);
 { const r = new THREE.Mesh(new THREE.TorusGeometry(0.75, 0.025, 8, 96), new THREE.MeshBasicMaterial({ color: 0xff8a3c })); r.rotation.x = Math.PI / 2; halo.add(r);
@@ -56,12 +62,13 @@ const disc = new THREE.Group(); scene.add(disc);
 
 // ---------- post (tilt-shift) ----------
 const camera = new THREE.PerspectiveCamera(30, W / H, 0.1, 120);
-const post = makePost(renderer, scene, camera, W, H, { ssaa: SSAA, msaa: 0 });
+const post = makePost(renderer, scene, camera, W, H, { ssaa: SSAA, msaa: 0, ao: q.get('ao') !== '0', aoRadius: 0.25, aoThickness: 0.5, aoScale: 1.2, aoAmt: 0.7 });
 post.grade.uniforms.sat.value = 1.18; post.grade.uniforms.contrast.value = 0.32; post.grade.uniforms.amt.value = 0.22; post.grade.uniforms.warm.value = 0.25;
 post.bloom.strength = 0.12; post.bloom.threshold = 0.92;
 
 // ---------- overlays ----------
 const ov = document.getElementById('ov'); ov.innerHTML = '';
+Object.assign(ov.style, { width: CW + 'px', height: CH + 'px', inset: 'auto', left: 0, top: 0, transform: `scale(${UI})`, transformOrigin: '0 0' });
 const css = document.createElement('style'); css.textContent = `
   #ov { font-family: 'Noto Sans Thai', sans-serif; }
   .o { position: absolute; will-change: transform, opacity; }
@@ -111,52 +118,69 @@ const iconCircle = (svg, label) => `<div style="text-align:center;width:250px"><
 const OV = [];
 const add = (html, cls, style, t0, t1, o = {}) => { const d = document.createElement('div'); d.className = 'o ' + cls; d.innerHTML = html; Object.assign(d.style, style); ov.appendChild(d); OV.push({ el: d, t0, t1, ...o }); return d; };
 // ---------- story ----------
-const ctx = { THREE, camera, world, P, uncle, disc, halo, add, row, shieldSVG, ICON, zapSVG, iconCircle, logoBL };
-const shots = SCENES(ctx);
-for (const s of SUBS) if (!q.has('cleanstart') || s.t0 >= FROM - 0.05) add(`<span>${s.text.replace(/\n/g, '<br>')}</span>`, 'sub', { top: '1405px' }, s.t0, s.t1, { anim: 'fade', sub: true });
-add(`<span>${DISCLAIMER}</span>`, 'disc', { top: '398px' }, 30.3, 56, { anim: 'fade' });
+// lip sync from the voice syllables (demo: line 3 moved from 12.3 s to its demo time)
+const SYL = DEMO_MODE ? SYLLABLES.filter(([a]) => a > 12.2 && a < 18.4).map(([a, b]) => [a - 12.3 + DEMO_VOICE.at, b - 12.3 + DEMO_VOICE.at]) : SYLLABLES;
+const mouthAt = t => { let m = 0; for (const [a, b] of SYL) { if (b < t - 0.2) continue; if (a > t + 0.2) break;
+  const c = (a + b) / 2, w = Math.max(0.11, b - a) * 0.62, x = (t - c) / w; if (Math.abs(x) < 1) m = Math.max(m, Math.cos(x * Math.PI / 2) * (0.55 + 0.4 * Math.min(1, (b - a) / 0.2))); }
+  return 0.18 + 0.72 * m; };
+const blinkAt = t => ((t % 3.3) / 3.3 > 0.96 ? 1 : 0);
+const ctx = { THREE, camera, world, P, uncle, disc, halo, add, row, shieldSVG, ICON, zapSVG, iconCircle, logoBL, rcbo, mouthAt, blinkAt };
+let shots = DEMO_MODE ? DEMO(ctx) : SCENES(ctx);
+// ?look=BCH|BRO-16|…&yaw=&lev=&dist= : product inspection shot on the hero pedestal (development check, no overlays)
+if (q.get('look')) { const m = q.get('look'), L = m === 'BCH' ? makeBCH(THREE, { scale: 0.021, logo: logoCH }) : makeRCBO(THREE, { model: m, scale: 0.021, logo: logoCH }); scene.add(L);
+  const yaw = +(q.get('yaw') || 0), d = +(q.get('dist') || 7), el = +(q.get('el') || 0.25), hh = L.userData.heightW, PX = 4.3, PZ = 3.9, PY = 0.63;
+  shots = [{ t0: 0, t1: 99, sun: [12, 13, 15], bandW: 0.4, aper: 3, camAt: () => ({ pos: [PX + Math.sin(yaw) * d, PY + hh / 2 + el * d, PZ + Math.cos(yaw) * d], target: [PX, PY + hh / 2, PZ], fov: 30 }),
+    focus: () => [PX, PY + hh / 2, PZ], update() { world.pedestals.hero.g.visible = true; L.position.set(PX, PY, PZ); L.setLever(+(q.get('lev') || 0)); } }];
+  for (const o of OV) o.t1 = -1; }
+if (DEMO_MODE) { if (!STILL) for (const s of DEMO_SUBS) add(`<span>${s.text.replace(/\n/g, '<br>')}</span>`, 'sub', { top: '1585px' }, s.t0, s.t1, { anim: 'fade' }); }
+else for (const s of SUBS) if (!q.has('cleanstart') || s.t0 >= FROM - 0.05) add(`<span>${s.text.replace(/\n/g, '<br>')}</span>`, 'sub', { top: '1405px' }, s.t0, s.t1, { anim: 'fade', sub: true });
+if (!DEMO_MODE) add(`<span>${DISCLAIMER}</span>`, 'disc', { top: '398px' }, 30.3, 56, { anim: 'fade' });
 
 // ---------- render ----------
 const ease = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 const lerp = (a, b, k) => a + (b - a) * k, lerp3 = (a, b, k) => a.map((v, i) => lerp(v, b[i], k));
 const v3 = new THREE.Vector3();
-function project(p) { v3.set(...p).project(camera); return [(v3.x * 0.5 + 0.5) * W, (-v3.y * 0.5 + 0.5) * H, v3.z]; }
+function project(p) { v3.set(...p).project(camera); return [(v3.x * 0.5 + 0.5) * CW, (-v3.y * 0.5 + 0.5) * CH, v3.z]; }   // overlay CSS px
 window.project = project;
 
 function setCamera(s, t) {
   const k = ease(Math.min(1, Math.max(0, (t - s.t0) / (s.t1 - s.t0))));
+  if (s.camAt) { const c = s.camAt(Math.min(1, Math.max(0, (t - s.t0) / (s.t1 - s.t0))));
+    camera.position.set(...c.pos); camera.lookAt(...c.target); camera.fov = c.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld(true); return k; }
   const c0 = s.cam[0], c1 = s.cam[1] || c0;
   camera.position.set(...lerp3(c0.pos, c1.pos, k)); camera.lookAt(...lerp3(c0.target, c1.target, k));
   camera.fov = lerp(c0.fov, c1.fov ?? c0.fov, k); camera.updateProjectionMatrix(); camera.updateMatrixWorld(true);
   return k;
 }
-function hideAll() { for (const p of Object.values(P)) { p.visible = false; p.scale.setScalar(1); } disc.visible = false; halo.visible = false; uncle.group.visible = false;
+function hideAll() { rcbo.visible = false; for (const p of Object.values(P)) { p.visible = false; p.scale.setScalar(1); p.setLever(0); p.setTest(0); } disc.visible = false; halo.visible = false; uncle.group.visible = false;
   for (const p of Object.values(world.pedestals)) p.g.visible = false; world.appliances.upper.visible = true;
   const A = world.appliances; A.dining.visible = true; A.mwLight.visible = false; A.heaterLed.visible = false; A.cooktop.userData.rings.forEach(r => r.visible = false); }
 
 window.render = (tt = 0) => {
-  const t = tt + FROM;
+  const t = STILL && shots.stills?.[STILL] ? shots.stills[STILL].t : tt + FROM;
   const s = shots.find(x => t >= x.t0 && t < x.t1) || shots.at(-1);
   hideAll(); world.setCut(s.cut || {}); world.roof.visible = !!s.roof;
   const k = setCamera(s, t); post.grade.uniforms.expo.value = s.expo ?? (s.cut ? 0.88 : 1);
   s.update?.(t - s.t0, k, t);
+  const SV = STILL && shots.stills?.[STILL];
+  if (SV) { camera.position.set(...SV.cam.pos); camera.lookAt(...SV.cam.target); camera.fov = SV.cam.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld(true); if (SV.hideUncle) uncle.group.visible = false; }
   // sun per shot (front-light what we see)
   const sp = s.sun || [6, 14, 10]; sun.position.set(...sp); sun.target.position.set(0, 0, -1);
   scene.updateMatrixWorld(true);
   // focus: physical focus at the subject, band centred on it on screen
-  const f = s.focus(t - s.t0, k); const fp = project(f);
+  const f = SV ? SV.focus : s.focus(t - s.t0, k); const fp = project(f);
   post.dof.focus = camera.position.distanceTo(v3.set(...f)); post.dof.aper = post.dof.focus * (s.aper ?? 9);
-  Object.assign(post.dof.band, { y: 1 - fp[1] / H, w: s.bandW ?? 0.12, amp: 20, mix: q.has('mix') ? +q.get('mix') : 0.55, tilt: 0, pow: 1.25 }); post.dof.maxCoc = q.get('dof') === '0' ? 0 : 18;
+  Object.assign(post.dof.band, { y: 1 - fp[1] / CH, w: s.bandW ?? 0.12, amp: 20 * UI, mix: q.has('mix') ? +q.get('mix') : 0.55, tilt: 0, pow: 1.25 }); post.dof.maxCoc = q.get('dof') === '0' ? 0 : 18 * UI;
   post.composer.render();
   // overlays
   for (const o of OV) {
-    const on = t >= o.t0 && t < o.t1; o.el.style.display = on ? 'block' : 'none'; if (!on) continue;
+    const on = t >= o.t0 && t < o.t1 && !STILL; o.el.style.display = on ? 'block' : 'none'; if (!on) continue;
     const a = Math.min(1, (t - o.t0) / 0.35, (o.t1 - t) / 0.3);
     let tr = '';
     if (o.anim === 'rise') tr = `translateY(${(1 - ease(Math.min(1, (t - o.t0) / 0.5))) * 60}px)`;
     if (o.anim === 'pop') { const x = Math.min(1, (t - o.t0) / 0.4); tr = `scale(${0.6 + 0.4 * (1 - Math.pow(1 - x, 3)) + Math.sin(x * Math.PI) * 0.08})`; }
     if (o.at3) { if (o.base == null) o.base = 'translate(-50%,-50%)'; let [x, y] = project(o.at3(t)); x += o.dx || 0;
-      if (o.base === 'translate(-50%,-100%)') { const hw = o.el.offsetWidth / 2 + 24; x = Math.min(W - hw, Math.max(hw, x)); }
+      if (o.base === 'translate(-50%,-100%)') { const hw = o.el.offsetWidth / 2 + 24; x = Math.min(CW - hw, Math.max(hw, x)); }
       o.el.style.left = x + 'px'; o.el.style.top = (y + (o.dy || 0)) + 'px'; }
     const base = o.base || '';
     o.el.style.opacity = Math.max(0, a); o.el.style.transform = `${base} ${tr}`;
@@ -164,6 +188,6 @@ window.render = (tt = 0) => {
   }
 };
 window.TEXTS = t => OV.filter(o => t >= o.t0 && t < o.t1 && !o.pass).map((o, i) => ({ id: o.id || i, text: o.el.innerText }));
-window.DUR = SLICE ?? 60;
-window.render(+(q.get('t') || 0) - FROM);
+window.DUR = SLICE ?? (DEMO_MODE ? 10 : 60);
+window.render(STILL && shots.stills?.[STILL] ? shots.stills[STILL].t : +(q.get('t') || 0) - FROM);
 window.READY = true;

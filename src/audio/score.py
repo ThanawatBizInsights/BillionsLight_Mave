@@ -70,6 +70,9 @@ add(fx, whoosh(.6), 12.0, .35)                              # RCBO rises out of 
 for t0 in (14.2, 15.0, 15.8): add(fx, pop(.8), t0, .25, .5)   # shields
 add(fx, ding(.6), 16.4, .18, .3)                            # TEST ring
 for t0 in (12.6, 20.5): add(fx, whoosh(.3), t0, .15)          # cards
+add(fx, click(.5, 1.6), 17.2, .45, .2); add(fx, click(.4, 1.3), 17.75, .3, .2)   # TEST button pressed / released (3D)
+add(fx, click(.6, 1.0), 17.45, .6, .3); add(fx, thump(.6, 90), 17.45, .3, .3)    # the test trips the lever
+add(fx, whoosh(.4), 23.0, .22)                                                    # cut to the macro of the RCBO
 # washing machine hum + leak crackle (electrical buzz, 20–23.6 s)
 d = 3.6; tt = t_(d); hum = (np.sin(2 * np.pi * 100 * tt) * .5 + np.sin(2 * np.pi * 50 * tt)) * .3
 crack = hp(noise(d), 2500) * (np.random.default_rng(3).random(len(tt)) > .9985) * 4

@@ -9,5 +9,6 @@
 | 3D world, mascot, animation | original procedural code in `src/` | client's own |
 | Tilt-shift post-processing `src/lib/tiltpost.js` | Lemo-Opuscar `styles/tilt-shift/demo/post.js` | MIT |
 | three.js | three.js authors | MIT |
-| Fonts Prompt, Noto Sans Thai | Google Fonts | SIL Open Font License 1.1 (`src/assets/fonts/OFL-*.txt`) |
+| Fonts Prompt, Noto Sans Thai, Arimo (product label lettering) | Google Fonts | SIL Open Font License 1.1 (`src/assets/fonts/OFL-*.txt`) |
+| CHANG_Vector_Set.zip (SVG traces of the 4 products) | supplied by BILLIONSLIGHT | used only as an outline/proportion reference; the 3D models in `src/breaker3d.js` are rebuilt from the product photos |
 | Rendering pipeline | Lemo-Opuscar (lemomo-ai/lemo-opuscar) | MIT code; films made with it belong to their makers |

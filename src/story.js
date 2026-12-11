@@ -38,6 +38,9 @@ const mouthAt = t => { let m = 0;
   for (const [a, b] of SYLLABLES) { if (b < t - 0.2) continue; if (a > t + 0.2) break;
     const c = (a + b) / 2, w = Math.max(0.11, b - a) * 0.62, x = (t - c) / w; if (Math.abs(x) < 1) m = Math.max(m, Math.cos(x * Math.PI / 2) * (0.55 + 0.4 * Math.min(1, (b - a) / 0.2))); }
   return 0.18 + 0.72 * m; };
+// lever trip: 1 ON → 0 OFF at tt (fast snap with a small mechanical bounce); TEST press curve
+const leverTrip = (t, tt) => t < tt ? 1 : t < tt + 0.1 ? 1 - (t - tt) / 0.1 : Math.max(-0.08, -0.06 * Math.exp(-(t - tt - 0.1) * 9) * Math.cos((t - tt - 0.1) * 40));
+const pressAt = (t, a, b) => clamp((t - a) / 0.18) * (1 - clamp((t - b) / 0.25));
 const blinkAt = t => { const p = (t % 3.3) / 3.3; return p > 0.96 ? 1 : 0; };
 
 export function SCENES(c) {
@@ -99,6 +102,7 @@ export function SCENES(c) {
       // reveal: rises out of the pedestal (0–1.1 s) seen from the side, then turns to face the camera by 16.6 s
       const r = easeOut(tl / 1.1), a = 1.15 * (1 - easeIO(clamp((tl - 0.3) / 4.3))) + 0.12 * Math.sin((tl - 4.6) * 0.8) * easeOut((tl - 4.6) / 1);
       P.rcboHero.scale.setScalar(0.75 + 0.25 * r); faceCam(P.rcboHero, 4.3, BY + 0.31 - (1 - r) * 0.9, 3.9, a); ped.turn.rotation.y = a;
+      P.rcboHero.setTest(pressAt(t, 17.2, 17.75)); P.rcboHero.setLever(leverTrip(t, 17.45));
       halo.visible = r < 1; halo.position.set(4.3, BY + 0.34, 3.9); halo.scale.setScalar(0.9 * (1 - r) + 0.01);
       // uncle: presents (open hand), nods on "ลดความเสี่ยง", then points at the TEST button
       const present = { sh: [0.75, 0.3, 0.45], elbow: 0.9, wrist: [0.2, -0.8, -0.3] }, point = { sh: [1.05, 0.15, 0.62], elbow: 0.35, wrist: [0.1, -0.2, 0] };
@@ -115,20 +119,26 @@ export function SCENES(c) {
   add('ปุ่ม TEST', 'pin', { background: '#ffb21e', color: '#1d3470' }, 16.6, 20, { anim: 'pop', at3: () => frontPt(P.rcboHero, 29, 71.5), base: 'translate(-50%,0)', dy: 70 });
 
   // 4 — Leakage demonstration (20–27): nobody touches the appliance
-  S.push({ t0: 20, t1: 27, key: 23.9, cut: { ...interior, div3: 0.35 }, sun: [6, 16, 8],
+  S.push({ t0: 20, t1: 23.0, key: 22.6, cut: { ...interior, div3: 0.35 }, sun: [6, 16, 8],
     cam: [{ pos: [3.35, 5.4, -0.2], target: [3.1, 1.0, -5.2], fov: 32 }, { pos: [3.3, 4.8, -1.0], target: [3.1, 1.0, -5.2], fov: 32 }], expo: 0.8,
     focus: () => [3.1, FY + 0.6, -5.4], bandW: 0.12,
     update(tl, k, t) { world.appliances.upper.visible = false;
       const d = world.appliances.drum; if (d) { const run = t < tripT ? 1 : Math.max(0, 1 - (t - tripT) / 0.8); d.rotation.z = -(t < tripT ? (t - 20) * 9 : (tripT - 20) * 9 + (1 - Math.pow(run, 2)) * 0.6); d.position.x = run * Math.sin(t * 37) * 0.006; } } });
+  // 4b — macro on the RCBO itself (rebuilt 3D): the lever trips ON → OFF on its own pivot
+  const leakCut = 23.0;
+  S.push({ t0: leakCut, t1: 27, key: 26.0, sun: [9, 12, 16], bandW: 0.5, aper: 0.7, expo: 1.0,
+    camAt: (k) => { const p = P.rcboHero, s = p.userData.scale, y0 = BY + 0.31, yA = y0 + 62 * s, yB = y0 + 50 * s, y = yA + (yB - yA) * easeIO(k);
+      return { pos: [4.3 + 0.35 - 0.5 * k, y + 0.12, 3.9 + 4.3 - 0.5 * k], target: [4.3, y, 3.9], fov: 30 }; },
+    focus: () => [4.3, BY + 0.31 + 55 * P.rcboHero.userData.scale, 3.92],
+    update(tl, k, t) { const ped = world.pedestals.hero; ped.g.visible = true; ped.turn.rotation.y = 0;
+      const p = P.rcboHero; p.visible = true; p.position.set(4.3, BY + 0.31, 3.9); p.rotation.set(0, 0, 0); p.setLever(leverTrip(t, tripT + 0.55)); } });
+  { const fp = (mx, my) => () => frontPt(P.rcboHero, mx, my);
+    add('ON', 'pin', { background: '#22b04b', color: '#fff' }, leakCut + 0.15, tripT + 0.55, { anim: 'pop', at3: fp(48, 62), base: 'translate(-50%,-50%)' });
+    add('OFF · ตัดวงจร!', 'pin', { background: '#e23a3a', color: '#fff', fontSize: '42px' }, tripT + 0.6, 27, { anim: 'pop', at3: fp(43, 64), base: 'translate(-50%,-50%)',
+      tick: (tl, el) => { el.style.boxShadow = tl < 1.0 && tl % 0.3 < 0.15 ? '0 0 0 8px rgba(226,58,58,.45)' : '0 6px 16px rgba(0,0,0,.25)'; } }); }
   for (const [p, t0, s] of [[[2.6, FY + 0.75, -5.0], 20.6, 130], [[3.6, FY + 0.95, -5.0], 21.0, 115], [[2.75, FY + 0.15, -4.9], 21.4, 100], [[3.55, FY + 0.3, -4.9], 21.8, 95]])
-    add(c.zapSVG(s), 'zap', {}, t0, tripT + 0.9, { anim: 'pop', at3: () => p, tick: (tl, el) => { el.style.opacity = (Math.sin(tl * 23 + s) > -0.2 ? 1 : 0.7) * clamp((tripT + 0.9 - (t0 + tl)) / 0.3); } });
-  add('<span style="font-family:Prompt;font-weight:800">ไฟรั่ว!</span>', 'pin', { background: '#e23a3a', color: '#fff' }, 20.9, tripT + 0.9, { anim: 'pop', at3: () => [3.1, FY + 1.35, -5.4], base: pinBase });
-  // trip callout: the real photo (lever OFF). The snap is drawn as a downward motion trail of the photo's own lever, ending on the photo as-is
-  const lev = ghost => `<img class="lev" data-g="${ghost}" src="assets/products/lever_BRO-20.png">`;
-  add(`<div class="cimg"><img src="assets/products/front_BRO-20.png"><div class="levwin">${lev(3)}${lev(2)}${lev(1)}</div><div class="flash"></div></div><div>OFF · ตัดวงจร!</div>`, 'callout', { left: '700px', top: '470px' }, tripT, 27, { anim: 'pop',
-    tick: (tl, el) => { el.style.boxShadow = tl < 1.2 && tl % 0.3 < 0.15 ? '0 0 0 10px #e23a3a' : '0 14px 36px rgba(0,0,0,.3)';
-      const m = clamp((tl - 0.3) / 0.25); el.querySelectorAll('.lev').forEach(g => { const n = +g.dataset.g; g.style.transform = `translateY(${-(1 - m) * n * 20}%)`; g.style.opacity = tl < 0.3 ? 0 : (1 - m) * (1.05 - n * 0.25); });
-      el.querySelector('.flash').style.opacity = clamp(1 - Math.abs(tl - 0.55) / 0.2) * 0.85; } });
+    add(c.zapSVG(s), 'zap', {}, t0, leakCut, { anim: 'pop', at3: () => p, tick: (tl, el) => { el.style.opacity = (Math.sin(tl * 23 + s) > -0.2 ? 1 : 0.7) * clamp((leakCut - (t0 + tl)) / 0.3); } });
+  add('<span style="font-family:Prompt;font-weight:800">ไฟรั่ว!</span>', 'pin', { background: '#e23a3a', color: '#fff' }, 20.9, leakCut, { anim: 'pop', at3: () => [3.1, FY + 1.35, -5.4], base: pinBase });
   add(`<h1>ตรวจจับไฟรั่ว <span class="or">30mA</span></h1><h2>ตัดวงจรอัตโนมัติ</h2>`, 'card', { top: '170px' }, 20.5, 27, { anim: 'rise',
     tick: (tl, el) => { const h2 = el.querySelector('h2'); const x = clamp((tl - (tripT - 20.5)) / 0.35); h2.style.opacity = x; } });
 
@@ -156,7 +166,8 @@ export function SCENES(c) {
         const x = where[0], z = floating ? where[2] : where[1], y = floating ? where[1] : BY + 0.18;
         if (floating) { halo.visible = true; halo.position.set(x, y - 0.12 + bob * 0.5, z); halo.scale.setScalar(0.6 + 0.4 * rise); }
         else { disc.visible = true; disc.position.set(x, BY, z); }
-        prod.scale.setScalar(0.4 + 0.6 * rise); faceCam(prod, x, y - (1 - rise) * 0.5 + bob, z);
+        prod.scale.setScalar(0.4 + 0.6 * rise); faceCam(prod, x, y - (1 - rise) * 0.5 + bob, z, 0.28 * Math.sin(tl * 0.7));
+        prod.setLever(easeOut((tl - 1.1) / 0.22));
         extraUpdate?.(tl, t);
       } });
     add(`<div><span class="tag">${label}</span> <span style="font-family:Prompt;font-weight:800;font-size:60px;color:#1d3470">— ${model}</span></div><h2>${desc}</h2>`, 'card', { top: '170px', padding: '22px 36px 24px' }, t0 + 0.3, t0 + 7, { anim: 'rise' });
@@ -206,7 +217,7 @@ export function SCENES(c) {
     focus: () => [-3.5, BY + 1.2, 3.9], bandW: 0.18, aper: 6,
     update(tl, k, t) {
       const ped = world.pedestals.lineup; ped.g.visible = true; ped.turn.rotation.y = tl * 0.3;
-      const sway = Math.sin(tl * 0.9) * 0.18;
+      const sway = Math.sin(tl * 0.9 - 0.6) * 0.34;
       lineup.forEach(([p, x]) => faceCam(p, x, BY + 0.31, 3.9, sway));
       const up = easeOut((tl - 0.6) / 0.6);
       actor(-1.65, 5.15, -0.3, { armR: { sh: [0.45 * up, 0.1, 0.18 + 0.17 * up], elbow: 0.15 + 1.35 * up, wrist: [0, 0, 0] }, handR: up > 0.5 ? 'thumb' : 'relaxed', squint: 0.6, smile: 1.2, headRoll: -0.08 }, t);
