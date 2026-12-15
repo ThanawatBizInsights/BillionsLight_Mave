@@ -35,8 +35,9 @@ export function addHouseWiring(THREE, world) {
   for (let x = x0 + 0.15; x < x1; x += 0.35) box(0.045, 0.15, 0.06, M.clip, x, fy, fz + 0.015, flat);
   for (let y = fy - 0.3; y > oy + 0.2; y -= 0.35) box(0.15, 0.045, 0.06, M.clip, x1, y, fz + 0.015, flat);
   box(0.22, 0.22, 0.06, M.box, x1, oy, fz + 0.02, flat);
-  const glowB = box(x1 - x0 + 0.1, 0.24, 0.01, M.glow.clone(), (x0 + x1) / 2, fy, fz + 0.05, flat);
+  const glowB = box(x1 - x0 + 0.12, 0.26, 0.004, M.glow.clone(), (x0 + x1) / 2 - 0.0, fy, -2.176, flat);   // halo behind the cable
+  (box(0.26, fy - oy + 0.1, 0.004, glowB.material, x1 - (x0 + x1) / 2, (oy - fy) / 2 + 0.03, 0, glowB)); glowB.traverse(o => { o.castShadow = o.receiveShadow = false; });
 
-  const setHighlight = (which, k) => { (which === 'conduit' ? glowA : glowB).material.opacity = 0.45 * k; };
+  const setHighlight = (which, k) => { if (which === 'conduit') glowA.material.opacity = 0.45 * k; else glowB.material.opacity = 0.85 * k; };
   return { root, conduit: { mid: [cx, cy, -0.6], start: [cx, cy, z0], end: [cx, oy, z1] }, flat: { mid: [(x0 + x1) / 2, fy, fz], end: [x1, oy, fz] }, setHighlight };
 }

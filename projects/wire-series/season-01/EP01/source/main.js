@@ -1,5 +1,5 @@
 // EP01 — รู้จักประเภทสายไฟในบ้าน. Full episode layout (storyboard v1). Scenes: C workbench, B house, E right/wrong, F counter.
-// Timing is the storyboard estimate until the approved MrChoke narration exists; then T/SUBS/syllables come from the voice build.
+// Timing follows the approved MrChoke narration: audio/timeline.json → library/audio/voice_track.py → narration.js (SUBS, SYL).
 // The approved Phase-4 visual test is kept unchanged in visual_test.js.
 import * as THREE from 'three';
 import { createStage } from '../../../../../library/engine/stage.js';
@@ -10,6 +10,7 @@ import { buildCounter } from '../../../../../library/environments/counter.js';
 import { makeCable } from '../../../../../library/environments/cables.js';
 import { addHouseWiring } from '../../../../../library/environments/house_wiring.js';
 import { buildWorld } from '../../../../../src/world.js';
+import { SUBS, SYL } from './narration.js';
 
 const st = await createStage(THREE, { bg: 0xe6edf6 });
 const { scene, uncle, card, sub, add, actor } = st;
@@ -39,8 +40,10 @@ const blackCable = (x, z, ry) => { const m = new THREE.Mesh(new THREE.CylinderGe
   m.position.set(x, E.ground + 0.03 * U, z); m.castShadow = true; E.root.add(m); return m; };
 blackCable(-0.33 * U, 0.1 * U, 0.15); blackCable(0.33 * U, 0.1 * U, -0.15);
 
-// ---------- timing (storyboard estimate; replaced by narration timing) ----------
-const T = { s1: 0, s2: 3, s3a: 8, s3b: 10.5, s3c: 13, s3d: 15.5, s4a: 18, s4b: 23, s5: 28, s6: 36, end: 44 };
+// ---------- timing (cut points on the narration phrases; see audio/timeline.json) ----------
+// s3b = one move VAF → NYY ("เปลือกนอก"), s3d = IEC 53 ("สายอ่อน"); cue = word starts used for pins/highlights
+const T = { s1: 0, s2: 4.0, s3a: 10.1, s3b: 14.34, s3d: 16.5, s4a: 19.66, s4b: 24.62, s5: 27.1, s6: 36.5, end: 44.9 };
+const cue = { talk: 6.9, vafNyy: 15.4, conduit: 22.16, color: 28.66, type: 34.15, next: 40.0 };
 
 // ---------- text ----------
 card(`<h1 style="text-align:center">สายไฟหน้าตาคล้ายกัน<br><span class="or">ใช้แทนกันได้ไหม?</span></h1>`, T.s1 + 0.2, T.s2 - 0.05);
@@ -50,36 +53,26 @@ card(`<h1 style="text-align:center;font-size:50px">ฉนวนชั้นเ�
 card(`<h1 style="text-align:center">ชนิดสาย <span class="or">=</span> วิธีเดินสาย</h1>`, T.s4a + 0.1, T.s5);
 card(`<h1 style="text-align:center">ดูชนิดสาย<br><span class="or">ไม่ใช่ดูสี</span></h1>`, T.s5 + 0.1, T.s6);
 card(`<div style="text-align:center"><span class="series">ลุงช่างเล่าเรื่องไฟ <b>by BILLIONSLIGHT</b></span></div>
-  <h2 style="text-align:center">ตอนหน้า: <span style="color:#f8662c">สาย THW (60227 IEC 01)</span></h2>`, T.s6 + 2.5, T.end + 1, 120);
-const SUBS = [
-  [T.s1 + 0.3, T.s2 - 0.05, 'สายไฟหน้าตาคล้ายกัน\nใช้แทนกันได้ไหม?'],
-  [T.s2 + 0.2, 5.4, 'สวัสดีครับ ลุงช่างจากแสงพันล้าน'], [5.4, T.s3a, 'วันนี้มารู้จักสายไฟในบ้านกัน'],
-  [T.s3a, 11.5, 'สายไฟในบ้านมีหลายแบบ'], [11.5, 15.5, 'บางแบบมีฉนวนชั้นเดียว\nบางแบบมีเปลือกนอกหุ้มอีกชั้น'], [15.5, T.s4a, 'บางแบบเป็นสายอ่อน\nไว้ต่อเครื่องใช้ไฟฟ้า'],
-  [T.s4a, 20.5, 'แต่ละชนิดเดินสายต่างกัน'], [20.5, T.s4b, 'สายแกนเดียว ต้องเดินในท่อ'], [T.s4b, T.s5, 'สายแบน เดินเกาะผนังได้'],
-  [T.s5, 31, 'ที่ผิดกันบ่อย คือดูแค่สีหรือหน้าตา'], [31, 33.6, 'สายสีดำ ไม่ได้แปลว่า\nฝังดินได้ทุกเส้น'], [33.6, T.s6, 'ต้องดูชนิดสายที่พิมพ์ไว้บนสาย'],
-  [T.s6, 39.8, 'จะเดินสายจริง\nให้ช่างไฟฟ้าช่วยตรวจนะครับ'], [39.8, T.end, 'ตอนหน้า ลุงจะพาไปรู้จักสาย THW'],
-];
+  <h2 style="text-align:center">ตอนหน้า: <span style="color:#f8662c">สาย THW (60227 IEC 01)</span></h2>`, cue.next, T.end + 1, 120);
 for (const [a, b, t] of SUBS) sub(t, a, b);
 // labels pinned to the cable ends (names as verified in research.md)
 const pin = (text, p, t0, t1) => add(text, 'pin', {}, t0, t1, { at3: () => p(), base: 'translate(-50%,-100%)', dy: -14 });
 pin('60227 IEC 01 (THW)', () => cableEnd(0, 0.05 * U), T.s3a + 0.3, T.s3b);
-pin('VAF', () => cableEnd(1, 0.09 * U), T.s3b + 0.2, T.s3c);
-pin('NYY', () => cableEnd(2, 0.08 * U), T.s3c + 0.2, T.s3d);
+pin('VAF', () => cableEnd(1, 0.09 * U), T.s3b + 0.2, cue.vafNyy + 0.3);
+pin('NYY', () => cableEnd(2, 0.08 * U), cue.vafNyy + 0.2, T.s3d);
 pin('60227 IEC 53', () => cableEnd(3, 0.1 * U), T.s3d + 0.2, T.s4a);
-pin('สายแกนเดียว ในท่อ', () => wiring.conduit.mid, T.s4a + 2.4, T.s4b);
-pin('สายแบน ตีกิ๊บ', () => wiring.flat.mid, T.s4b + 0.6, T.s5);
-pin('ดูแค่สี', () => at('E', E.left), T.s5 + 0.8, T.s6);
-pin('ดูชนิดสาย', () => at('E', E.right), T.s5 + 5.5, T.s6);
-add('พรีวิวผัง · ยังไม่มีเสียงจริง', 'tagtest', {}, 0, 99);
+pin('สายแกนเดียว ในท่อ', () => wiring.conduit.mid, cue.conduit, T.s4b);
+pin('สายแบน ตีกิ๊บ', () => [-1.25, 2.47, -2.15], T.s4b + 0.6, T.s5);
+pin('ดูแค่สี', () => at('E', E.left), cue.color, T.s6);
+pin('ดูชนิดสาย', () => at('E', E.right), cue.type, T.s6);
+add('PREVIEW 480p', 'tagtest', {}, 0, 99);
 
-// placeholder lip-sync rhythm inside every subtitle (replaced by the narration syllables)
-const syl = []; for (const [a, b] of SUBS) for (let t = a + 0.1; t < b - 0.2; t += 0.18) syl.push([t, t + 0.13]);
-st.setSyllables(syl);
+st.setSyllables(SYL);  // mouth opens on the syllable nuclei of the real voice
 
 // ---------- acting ----------
-const acting = poseTrack([[0, 'think'], [T.s2, 'greet'], [5.1, 'talk'], [T.s3d, 'pointRight'], [T.s4a, 'pointLeft'], [T.s4b, 'explain'],
-  [T.s5, 'warn'], [T.s6, 'smile'], [T.s6 + 3.6, 'wave']]);
-const stand = { C: at('C', C.standAt), E: at('E', E.standAt), F: at('F', F.standAt), B: [-4.4, 0.42, 0.75], B2: [-2.3, 0.42, -0.95] };
+const acting = poseTrack([[0, 'think'], [T.s2, 'greet'], [cue.talk, 'talk'], [T.s3d, 'pointRight'], [T.s4a, 'pointLeft'], [T.s4b, 'explain'],
+  [T.s5, 'warn'], [T.s6, 'smile'], [cue.next, 'wave']]);
+const stand = { C: at('C', C.standAt), E: at('E', E.standAt), F: at('F', F.standAt), B: [-3.2, 0.42, -1.55], B2: [-2.65, 0.42, -1.25] };
 const place = (set, ry = 0) => (tl, k, t) => actor(...stand[set], ry, acting(t), t);
 const noUncle = () => {};
 
@@ -95,16 +88,18 @@ const shots = [
   { t0: T.s2, t1: T.s3a, ...sunC, aper: 5, bandW: 0.3, cam: [camC([0.6, 0.7, 2.3], [-0.05, 0.42, -0.42]), camC([0.3, 0.62, 2.75], [-0.05, 0.4, -0.42])],
     focus: () => [stand.C[0], by + 0.5 * U, stand.C[2]], update: place('C') },
   closeUp(T.s3a, T.s3b, 0, [0.75, 0.32, 0.95], [0.55, 0.28, 0.85]),
-  closeUp(T.s3b, T.s3c, 1, [0.75, 0.32, 0.8], [0.55, 0.28, 0.7]),
-  closeUp(T.s3c, T.s3d, 2, [0.75, 0.32, 0.65], [0.55, 0.28, 0.55]),
+  // one camera move along the bench: VAF → NYY (both have an outer sheath)
+  { t0: T.s3b, t1: T.s3d, ...sunC, aper: 2.6, bandW: 0.14,
+    cam: [{ ...camC([0.7, 0.32, 0.8], [0, 0, 0]), target: cableEnd(1, 0.1 * U) }, { ...camC([0.6, 0.3, 0.6], [0, 0, 0]), target: cableEnd(2, 0.08 * U) }],
+    focus: (tl, k) => { const a = cableEnd(1, 0.06 * U), b = cableEnd(2, 0.06 * U); return a.map((v, j) => v + (b[j] - v) * k); }, update: noUncle },
   { t0: T.s3d, t1: T.s4a, ...sunC, aper: 3.5, bandW: 0.2, cam: [camC([0.75, 0.6, 1.3], [0.05, 0.12, -0.2]), camC([0.85, 0.75, 1.7], [0.0, 0.18, -0.25])],
     focus: () => cableEnd(3, 0.1 * U), update: place('C') },
   // house: left-wall conduit, then the flat cable on the middle wall (front wall cut low)
   { t0: T.s4a, t1: T.s4b, sun: [3, 16, 9], shadowR: 13, cut: { front: 0.35, div3: 0.35 }, aper: 7, bandW: 0.2,
     cam: [{ pos: [-1.6, 3.6, 2.6], target: [-5.6, 1.7, -0.4], fov: 34 }, { pos: [-2.4, 3.2, 1.9], target: [-5.8, 1.9, -0.5], fov: 34 }],
-    focus: () => wiring.conduit.mid, update: (tl, k, t) => { wiring.setHighlight('flat', 0); wiring.setHighlight('conduit', Math.min(1, Math.max(0, (tl - 2.2) / 0.6))); place('B', 0.5)(tl, k, t); } },
+    focus: () => wiring.conduit.mid, update: (tl, k, t) => { wiring.setHighlight('flat', 0); wiring.setHighlight('conduit', Math.min(1, Math.max(0, (tl - (cue.conduit - T.s4a)) / 0.6))); place('B', 0.5)(tl, k, t); } },
   { t0: T.s4b, t1: T.s5, sun: [3, 16, 9], shadowR: 13, cut: { front: 0.35, div3: 0.35 }, aper: 7, bandW: 0.2,
-    cam: [{ pos: [-0.6, 3.4, 1.9], target: [-1.7, 2.0, -2.18], fov: 36 }, { pos: [-1.0, 3.1, 1.3], target: [-1.6, 2.1, -2.18], fov: 36 }],
+    cam: [{ pos: [-0.2, 2.35, 1.1], target: [-1.0, 1.85, -2.18], fov: 38 }, { pos: [-0.3, 2.33, 0.85], target: [-1.0, 1.87, -2.18], fov: 38 }],
     focus: () => wiring.flat.mid, update: (tl, k, t) => { wiring.setHighlight('conduit', 0); wiring.setHighlight('flat', Math.min(1, tl / 0.6)); place('B2', 0.35)(tl, k, t); } },
   { t0: T.s5, t1: T.s6, sun: [2 * U, 6 * U, 5 * U], sunTarget: SET.E, aper: 5, bandW: 0.3,
     cam: [{ pos: at('E', [0.2 * U, 1.9 * U, 4.4 * U]), target: at('E', [0.0, 0.62 * U, 0.05 * U]), fov: 32 }, { pos: at('E', [0.05 * U, 1.7 * U, 3.9 * U]), target: at('E', [0.0, 0.62 * U, 0.05 * U]), fov: 32 }],

@@ -2,3 +2,4 @@ out/.*_segs-*/
 *.lock
 out/final_picture.mp4
 __pycache__/
+projects/wire-series/**/audio/*.wav
