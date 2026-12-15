@@ -8,7 +8,8 @@
 //   nyy    NYY (single core): stranded copper, PVC insulation, PVC outer sheath (black).
 //   iec53  60227 IEC 53: flexible cord, fine-stranded copper cores, PVC insulation, round PVC sheath.
 // No printing, brand names or TIS marks are drawn on any cable (none are verified yet).
-// OPEN POINTS (check against the real products BILLIONSLIGHT sells before the final): insulation/sheath colours, solid vs stranded
+// Shop photos (2026-12-15): Thai Yazaki YK 60227 IEC 01 THW, label 450/750V 70°C PVC, colours black/blue/red/green-yellow/grey.
+// OPEN POINTS (check against the real products BILLIONSLIGHT sells before the final): VAF/NYY/IEC 53 colours (no photos yet), solid vs stranded
 // conductor for IEC 01 and VAF at the sizes shown, core colours of VAF.
 
 const COL = {
@@ -36,7 +37,7 @@ export function makeCable(THREE, type, { length = 1.6, scale = 0.06 } = {}) {
   let endX = L, radius = 1;
 
   if (type === 'iec01') {                      // single conductor + insulation, no sheath
-    rod(0.62, 0, L, pvc(COL.white));
+    rod(0.62, 0, L, pvc(COL.blue));              // blue: one of the THW colours stocked at the shop (EP01/assets/reference_photos)
     rod(0.36, 0, L + 1.6, cu);
     endX = L + 1.6; radius = 0.62;
   } else if (type === 'vaf') {                 // flat sheath over two insulated conductors

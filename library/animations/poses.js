@@ -10,7 +10,7 @@ const breathe = tl => 0.015 * S(tl * 1.6);
 
 export const POSES = {
   // 1. greeting: right hand raised, palm open, small wave
-  greet: tl => ({ armR: arm(1.25, 0.1, 0.55, 1.6 + 0.18 * S(tl * 7), [0, -0.3, 0.25 * S(tl * 7)]), handR: 'open', armL: REST(),
+  greet: tl => ({ armR: arm(0.35, 0, 1.3, 1.45 + 0.22 * S(tl * 7), [0, -0.2, 0.25 * S(tl * 7)]), handR: 'open', armL: REST(),
     squint: 0.35, smile: 1.15, brow: 0.5, headRoll: -0.06, lean: breathe(tl) }),
   // 2. talking: relaxed beat gestures with the right hand
   talk: tl => ({ armR: arm(0.45 + 0.12 * S(tl * 2.2), 0.15, 0.32, 1.15 + 0.15 * S(tl * 2.2 + 1)), handR: 'open',
@@ -32,7 +32,7 @@ export const POSES = {
   // 9. smiling: thumbs up, happy eyes
   smile: tl => ({ armR: arm(0.45, 0.1, 0.35, 1.5, [0, 0, 0]), handR: 'thumb', armL: REST(), squint: 0.6, smile: 1.25, headRoll: -0.08, lean: breathe(tl) }),
   // 10. closing + waving goodbye: bigger, slower wave
-  wave: tl => ({ armR: arm(1.4, 0.1, 0.75, 1.3 + 0.35 * S(tl * 5.5), [0, -0.2, 0.35 * S(tl * 5.5)]), handR: 'open', armL: arm(0.1, 0, 0.25, 0.3),
+  wave: tl => ({ armR: arm(0.3, 0, 1.45, 1.1 + 0.4 * S(tl * 5.5), [0, -0.2, 0.35 * S(tl * 5.5)]), handR: 'open', armL: arm(0.1, 0, 0.25, 0.3),
     squint: 0.5, smile: 1.2, brow: 0.4, headRoll: -0.05 * S(tl * 2.75), lean: breathe(tl) }),
 };
 

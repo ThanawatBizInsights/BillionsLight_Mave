@@ -97,7 +97,9 @@ export async function createStage(THREE, opts = {}) {
       uncle.group.visible = false; hideAll();
       const k = setCamera(s, t); post.grade.uniforms.expo.value = s.expo ?? 1;
       s.update?.(t - s.t0, k, t);
-      sun.position.set(...(s.sun || [4, 9, 7])); sun.target.position.set(0, 0, 0);
+      const tg = s.sunTarget || [0, 0, 0], sp = s.sun || [4, 9, 7], sr = s.shadowR || 6;
+      sun.position.set(tg[0] + sp[0], tg[1] + sp[1], tg[2] + sp[2]); sun.target.position.set(...tg);
+      if (sun.shadow.camera.right !== sr) { Object.assign(sun.shadow.camera, { left: -sr, right: sr, top: sr, bottom: -sr }); sun.shadow.camera.updateProjectionMatrix(); }
       scene.updateMatrixWorld(true);
       const f = s.focus(t - s.t0, k), fp = project(f);
       post.dof.focus = camera.position.distanceTo(v3.set(...f)); post.dof.aper = post.dof.focus * (s.aper ?? 6);
@@ -117,5 +119,5 @@ export async function createStage(THREE, opts = {}) {
     window.render(+(q.get('t') || 0) - FROM);
     window.READY = true;
   }
-  return { scene, camera, uncle, logoBL, add, sub, card, actor, play, project, setSyllables, mouthAt, CW, CH };
+  return { sun, scene, camera, uncle, logoBL, add, sub, card, actor, play, project, setSyllables, mouthAt, CW, CH };
 }
