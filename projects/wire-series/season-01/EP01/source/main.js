@@ -65,7 +65,7 @@ pin('สายแกนเดียว ในท่อ', () => wiring.conduit.mi
 pin('สายแบน ตีกิ๊บ', () => [-1.25, 2.47, -2.15], T.s4b + 0.6, T.s5);
 pin('ดูแค่สี', () => at('E', E.left), cue.color, T.s6);
 pin('ดูชนิดสาย', () => at('E', E.right), cue.type, T.s6);
-add('PREVIEW 480p', 'tagtest', {}, 0, 99);
+if (!new URLSearchParams(location.search).has('final')) add('PREVIEW 480p', 'tagtest', {}, 0, 99);   // hidden in the final (--q 'final=1')
 
 st.setSyllables(SYL);  // mouth opens on the syllable nuclei of the real voice
 
