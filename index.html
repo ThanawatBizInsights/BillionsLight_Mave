@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<!-- Render entry for the wire series (ลุงช่างเล่าเรื่องไฟ by BILLIONSLIGHT). The RCBO film keeps its own entry in src/index.html.
+     Usage: render this folder with ?src=projects/wire-series/season-01/EP01/source/main.js (default = EP01). -->
+<title>ลุงช่างเล่าเรื่องไฟ by BILLIONSLIGHT — render</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face { font-family: 'Prompt'; font-weight: 800; src: url(src/assets/fonts/Prompt-ExtraBold.ttf); }
+@font-face { font-family: 'Prompt'; font-weight: 700; src: url(src/assets/fonts/Prompt-Bold.ttf); }
+@font-face { font-family: 'Prompt'; font-weight: 600; src: url(src/assets/fonts/Prompt-SemiBold.ttf); }
+@font-face { font-family: 'Noto Sans Thai'; font-weight: 100 900; src: url(src/assets/fonts/NotoSansThai-VF.ttf); }
+html, body { margin: 0; overflow: hidden; background: #e8eef7; font-family: 'Noto Sans Thai', sans-serif; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; }
+#ov { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+</style></head>
+<body><canvas id="gl"></canvas><div id="ov"></div>
+<script type="module">
+const src = new URLSearchParams(location.search).get('src') || 'projects/wire-series/season-01/EP01/source/main.js';
+if (!/^projects\/[\w\-\/]+\.js$/.test(src)) throw new Error('bad src');
+await import('./' + src);
+</script></body></html>
