@@ -2,6 +2,8 @@
 
 ภาพทั้งหมดสร้างด้วยโค้ด 3D (three.js) ในสไตล์ Tilt-Shift Miniature ของ Lemo-Opuscar ข้อความไทยเป็น HTML ซ้อนบนภาพ
 
+**เสียงประจำลุงช่าง BILLIONSLIGHT:** MrChoke (`CezSCDmxjuztI0fhYJbT`, eleven_v4) อนุมัติ 12 ธ.ค. 2026 — รายละเอียดใน `brand/voice/voice-profile.md`, ไฟล์อ้างอิงใน `brand/voice/reference/`, ขั้นตอนทำวิดีโอใน `CLAUDE.md` และสกิล `/product-video` (`.claude/skills/product-video/`). ผลคัดเลือกเสียงทั้งหมดอยู่ใน `voice_casting/`
+
 ## ไฟล์ผลงาน (โฟลเดอร์ `out/`)
 | ไฟล์ | คืออะไร |
 |---|---|
@@ -26,7 +28,7 @@
 | `products.js` + `assets/products/` | รูปถ่ายสินค้าที่ปรับตรงแล้ว (ใช้เป็นแบบวัดขนาด; เวอร์ชันเก่าที่ใช้รูปเป็นหน้า) |
 | `audio/score.py` | ดนตรีและเสียงประกอบ (สังเคราะห์ด้วยโค้ดทั้งหมด) |
 | `audio/build_vo.py` | วางเสียงพากย์ลงเวลา → `out/thai_voiceover.wav` และ `src/voice_timing.js` (เวลาซับ + ขยับปาก) |
-| `voice/` | ไฟล์เสียง ElevenLabs ต้นฉบับ (เสียง Mr.Phonradej, โมเดล eleven_v4) |
+| `voice/` | ไฟล์เสียง ElevenLabs ต้นฉบับ (เสียงประจำลุงช่าง MrChoke, โมเดล eleven_v4 — ดู `brand/voice/voice-profile.md`; ไฟล์เสียงเก่า Mr.Phonradej ยังเก็บไว้แต่ไม่ได้ใช้) |
 | `tools/make_srt.mjs` | สร้าง `subtitles_th.srt` จาก `story.js` |
 
 ## วิธีเรนเดอร์ใหม่ (ต้องมี Node 20+, Python 3.11+, FFmpeg 7+ และ Lemo-Opuscar)

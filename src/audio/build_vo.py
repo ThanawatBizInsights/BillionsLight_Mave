@@ -1,25 +1,46 @@
 """Places the ElevenLabs Thai voice takes on the 60 s timeline.
 Writes: out/thai_voiceover.wav (48 kHz mono→stereo), src/voice_timing.js (subtitle cue times + syllable times for lip sync).
 Usage: python build_vo.py <ffmpeg>   (run from the project root). Each line starts near its script time; a line that would overrun
-the next one is sped up slightly (atempo, at most 1.12×) — never cut."""
+the next one first has its long pauses shortened, then is sped up slightly (atempo, at most 1.12×) — words are never cut."""
 import sys, json, subprocess, numpy as np, soundfile as sf
 FF = sys.argv[1]; SR = 48000
 G = {x['id']: x for x in json.load(open('src/voice/gens.json'))}
 # (take id, script start, subtitle cue indexes in story.js SUBS)
-LINES = [('qht9E11ebznKeqTAeLvA', 0.4, [0]), ('JnpwR19ROnmhk2qwG78n', 5.2, [1, 2]), ('4OJmcp23ae1P0PNPQzS7', 12.3, [3, 4]),
-         ('eRXmZdYcjtMCA9fTrWIC', 20.3, [5, 6]), ('U0PdTbnaJobmm2sqKZy2', 27.05, [7]), ('k78O85tlKrbcDXdXaxCI', 30.15, [8, 9]),
-         ('yYd0mA6TpDAwdFdUVDMW', 37.2, [10, 11]), ('Eif1ZBhotuVSeWMAKaXa', 44.2, [12, 13]), ('UJBIIa9YpuBsS2dyBAvK', 51.0, [14, 15]),
-         ('kyE4vq5O5wr4B0gEjG1x', 56.1, [16])]
+LINES = [('NKDazNj6bTxwRF4Dr9Pp', 0.4, [0]), ('m5Xe4TxzBK3dQlEFU8eA', 5.2, [1, 2]), ('IcJXf6vc7hA29Wmwmp8p', 12.3, [3, 4]),
+         ('3hA1rHuhJjUgGLTE25Lp', 20.3, [5, 6]), ('X0ZMqMqdI3DZrGPr9Hro', 27.05, [7]), ('KUUisFmxyrzypH6i5ZoV', 30.15, [8, 9]),
+         ('667t44fx6DjTjXWAkqKF', 37.2, [10, 11]), ('ZQmcVMuMt3KHUS0vq0TC', 44.2, [12, 13]), ('HRcanEqVqZ2AB6Ij1ttB', 51.0, [14, 15]),
+         ('6VxqmFr8rPh1g8hc6w3m', 56.1, [16])]
 SUBTXT = json.loads(sys.argv[2]) if len(sys.argv) > 2 else None   # cue texts (from story.js) for splitting line → cues
 out = np.zeros(int(60 * SR)); cues = []; sylls = []
 for i, (gid, t0, ci) in enumerate(LINES):
     g = G[gid]; limit = (LINES[i + 1][1] - 0.12) if i + 1 < len(LINES) else 59.88
     words = [w for w in g['words'] if not w['text'].startswith('[')]
     a, b = max(0, words[0]['start'] - 0.04), g['duration_secs']
-    k = max(1.0, (b - a) / (limit - t0)); assert k <= 1.12, (gid, k)
-    pcm = subprocess.run([FF, '-v', 'error', '-ss', str(a), '-i', f'src/voice/{gid}.mp3', '-af', f'atempo={k:.4f}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
-    x = np.frombuffer(pcm, np.float32); s = int(t0 * SR); out[s:s + len(x)] += x[:len(out) - s]
-    T = lambda u: round(t0 + (u - a) / k, 3)
+    raw = np.frombuffer(subprocess.run([FF, '-v', 'error', '-ss', str(a), '-i', f'src/voice/{gid}.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                                       capture_output=True, check=True).stdout, np.float32)
+    # a take too long for its slot: first shorten its longest pauses (never below 0.24 s, cut from the middle with a short crossfade),
+    # so the line needs little or no speed-up; times are remapped so subtitles and lip sync stay on the words
+    cuts = []   # (original time of the cut, seconds removed)
+    room = (limit - t0) * 1.06
+    if (b - a) > room:
+        gaps = sorted(((w1['start'] - w0['end'], w0['end'], w1['start']) for w0, w1 in zip(words, words[1:]) if w1['start'] - w0['end'] > 0.3), reverse=True)
+        need = (b - a) - room
+        for gl, g0, g1 in gaps:
+            if need <= 0: break
+            rm = min(gl - 0.24, need); need -= rm; cuts.append(((g0 + g1) / 2, rm))
+        y = raw; xf = int(0.01 * SR)
+        for c, rm in sorted(cuts, reverse=True):   # from the end, so earlier sample positions stay valid
+            i0 = int((c - a - rm / 2) * SR); i1 = int((c - a + rm / 2) * SR)
+            fade = np.linspace(1, 0, xf, dtype=np.float32)
+            y = np.concatenate([y[:i0], y[i0:i0 + xf] * fade + y[i1:i1 + xf] * fade[::-1], y[i1 + xf:]])
+        raw = y
+    C = lambda u: u - sum(rm if u >= c + rm / 2 else max(0.0, u - (c - rm / 2)) if u > c - rm / 2 else 0.0 for c, rm in cuts)
+    k = max(1.0, (C(b) - a) / (limit - t0)); assert k <= 1.12, (gid, k)
+    x = np.frombuffer(subprocess.run([FF, '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'atempo={k:.4f}', '-f', 'f32le', '-'],
+                                     input=raw.astype(np.float32).tobytes(), capture_output=True, check=True).stdout, np.float32)
+    s = int(t0 * SR); out[s:s + len(x)] += x[:len(out) - s]
+    if cuts: print(f'  pauses shortened by {sum(r for _, r in cuts):.2f}s')
+    T = lambda u: round(t0 + (C(u) - a) / k, 3)
     ws = [(T(w['start']), T(w['end']), w['text']) for w in words]
     sylls += [[w0, w1] for w0, w1, _ in ws]
     end = T(b)
