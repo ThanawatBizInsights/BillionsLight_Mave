@@ -1,5 +1,5 @@
-// A coil of building wire as sold in the shop (Thai Yazaki THW coils, EP01/assets/reference_photos/IMG_7921):
-// wire wound in tight turns, a plain green label band round the outside. No text or logo is drawn on the band —
+// A generic coil of building wire (shape after the shop photos, EP01/assets/reference_photos/IMG_7921):
+// wire wound in tight turns, a plain label band round the outside (colour via `band`; EP02 uses plain white). No text or logo is drawn on the band —
 // the brand is named with an on-screen label instead (no logo artwork is redrawn).
 // makeCoil(THREE, { R, H, wire, color }) → THREE.Group lying flat (axis = +Y); userData: { R, H, top }
 export function makeCoil(THREE, { R = 0.5, H = 0.32, wire = 0.025, color = 0x3d7fd1, band = 0x8fd14f } = {}) {

@@ -1,7 +1,7 @@
 // EP02 — สาย THW หรือ 60227 IEC 01. Full episode (script v1, approved). Scenes: C workbench, B house, E right/wrong, F counter.
 // Timing follows the approved MrChoke narration: audio/timeline.json → library/audio/voice_track.py → narration.js (SUBS, SYL).
-// Brand: the client approved showing Thai Yazaki on the THW (2026-12-15) — on-screen name label only, no logo artwork,
-// no printing on the insulation until a close photo of the real cable print is available (research.md). The approved test is visual_test.js.
+// Brand: generic THW only (client decision 2026-12-16: no Yazaki name or logo in the video; plain label band on the coils,
+// no printing on the insulation). The approved test is visual_test.js.
 import * as THREE from 'three';
 import { createStage } from '../../../../../library/engine/stage.js';
 import { poseTrack } from '../../../../../library/animations/poses.js';
@@ -33,7 +33,7 @@ const sets = { B: world.root, C: C.root, E: E.root, F: F.root };
 
 // ---------- props ----------
 const [bx, by, bz] = at('C', C.benchTop);
-const coil = makeCoil(THREE, { R: 0.17 * U, H: 0.1 * U, wire: 0.008 * U }); coil.position.set(bx - 0.35 * U, by, bz - 0.12 * U); scene.add(coil); C.root.attach(coil);
+const coil = makeCoil(THREE, { R: 0.17 * U, H: 0.1 * U, wire: 0.008 * U, band: 0xf4f4f0 }); coil.position.set(bx - 0.35 * U, by, bz - 0.12 * U); scene.add(coil); C.root.attach(coil);
 const thw = makeCable(THREE, 'iec01', { length: 0.6 * U, scale: 0.045 * U }); thw.position.set(bx - 0.25 * U, by + thw.userData.radius, bz + 0.2 * U); scene.add(thw); C.root.attach(thw);
 const thwS = makeCable(THREE, 'iec01s', { length: 0.6 * U, scale: 0.045 * U }); thwS.position.set(bx - 0.25 * U, by + thwS.userData.radius, bz + 0.02 * U); scene.add(thwS); C.root.attach(thwS);
 const endOf = (c, back = 0) => { const p = new THREE.Vector3(); c.getWorldPosition(p); return [p.x + c.userData.endX - back, p.y, p.z]; };
@@ -48,9 +48,9 @@ const panel = new THREE.Group(); panel.position.set(0.66 * U, 0, 0.42 * U); pane
   const pipe = new THREE.Mesh(new THREE.CylinderGeometry(0.022 * U, 0.022 * U, 0.3 * U, 24), m(0xf7f7f3, { clearcoat: 0.4 })); pipe.rotation.z = Math.PI / 2; pipe.position.set(0, 0.28 * U, 0.04 * U); pipe.castShadow = true; panel.add(pipe);
   const w = new THREE.Mesh(new THREE.CylinderGeometry(0.011 * U, 0.011 * U, 0.36 * U, 16), m(0x3d7fd1, { roughness: 0.42 })); w.rotation.z = Math.PI / 2; w.position.set(0, 0.28 * U, 0.04 * U); panel.add(w);
   for (const x of [-0.1, 0.1]) b(0.025 * U, 0.06 * U, 0.03 * U, m(0xffffff), x * U, 0.28 * U, 0.06 * U); }
-// scene F: a Yazaki THW coil on the counter
+// scene F: a generic THW coil on the counter
 const [fx, fy, fz] = at('F', F.counterTop);
-const coilF = makeCoil(THREE, { R: 0.14 * U, H: 0.085 * U, wire: 0.007 * U }); coilF.rotation.z = Math.PI / 2; coilF.position.set(fx + 0.42 * U, fy + 0.14 * U, fz + 0.02 * U); scene.add(coilF); F.root.attach(coilF);   // standing on its edge, label band to camera
+const coilF = makeCoil(THREE, { R: 0.14 * U, H: 0.085 * U, wire: 0.007 * U, band: 0xf4f4f0 }); coilF.rotation.z = Math.PI / 2; coilF.position.set(fx + 0.42 * U, fy + 0.14 * U, fz + 0.02 * U); scene.add(coilF); F.root.attach(coilF);   // standing on its edge, label band to camera
 
 // ---------- timing (cut points on the narration; word cues from audio/timeline.json) ----------
 const T = { s1: 0, s2: 6.2, s3: 15.35, s4: 21.5, s5: 27.0, s6: 31.8, end: 42.0 };
@@ -71,7 +71,7 @@ card(`<div style="text-align:center"><span class="series">ลุงช่าง�
 for (const [a, b, t] of SUBS) sub(t, a, b);
 const pin = (text, p, t0, t1, below = false) => add(text, 'pin', {}, t0, t1, { at3: () => p(), base: below ? 'translate(-50%,0)' : 'translate(-50%,-100%)', dy: below ? 18 : -14 });
 const coilTop = () => { const p = new THREE.Vector3(); coil.getWorldPosition(p); return [p.x, p.y + coil.userData.H, p.z]; };
-pin('Thai Yazaki · 60227 IEC 01 THW', coilTop, 1.0, T.s2);
+pin('สาย THW (60227 IEC 01)', coilTop, 1.0, T.s2);
 pin('ตัวนำทองแดง', () => endOf(thw, 0.035 * U), cue.copper, T.s3);
 pin('ฉนวน PVC', () => endOf(thw, 0.1 * U), cue.pvc, T.s3, true);
 pin('เส้นเดี่ยว (Solid)', () => endOf(thw, 0.035 * U), cue.solid, T.s4);
@@ -80,7 +80,7 @@ pin('ในท่อร้อยสาย', () => wiring.conduit.mid, cue.condui
 pin('บนลูกถ้วยฉนวน', () => ins.userData.mid, cue.spool, T.s5, true);
 pin('ฝังดิน', () => at('E', [0, 0.25 * U, 0.3 * U]), cue.bury, T.s6);
 pin('ในท่อ ในอาคาร', () => at('E', [0.66 * U, 0.3 * U, 0.46 * U]), cue.bury + 0.5, T.s6);
-pin('Thai Yazaki · THW', () => { const p = new THREE.Vector3(); coilF.getWorldPosition(p); return [p.x - coilF.userData.H / 2, p.y + coilF.userData.R, p.z]; }, T.s6 + 0.6, cue.next);
+pin('สาย THW', () => { const p = new THREE.Vector3(); coilF.getWorldPosition(p); return [p.x - coilF.userData.H / 2, p.y + coilF.userData.R, p.z]; }, T.s6 + 0.6, cue.next);
 if (!FINAL) add('PREVIEW 480p', 'tagtest', {}, 0, 99);
 st.setSyllables(SYL);
 
