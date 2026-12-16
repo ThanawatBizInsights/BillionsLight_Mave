@@ -4,7 +4,7 @@
 //
 // Geometry follows the construction in the manufacturer sheets cited in projects/wire-series/season-01/EP01/research.md:
 //   iec01  60227 IEC 01 (THW): one copper conductor, PVC insulation only, no sheath.   iec01s: same with a stranded conductor.
-//   opts.color sets the insulation colour of iec01/iec01s.
+//   opts.color sets the insulation colour of iec01/iec01s; opts.sheath / opts.print set the VAF sheath colour and sheath print.
 //   vaf    VAF: flat, 2 insulated copper conductors side by side under one flat PVC sheath.
 //   nyy    NYY (single core): stranded copper, PVC insulation, PVC outer sheath (black).
 //   iec53  60227 IEC 53: flexible cord, fine-stranded copper cores, PVC insulation, round PVC sheath.
@@ -51,7 +51,15 @@ export function makeCable(THREE, type, opts = {}) {
     sh.moveTo(-w + r, -h); sh.lineTo(w - r, -h); sh.absarc(w - r, 0, h, -Math.PI / 2, Math.PI / 2); sh.lineTo(-w + r, h); sh.absarc(-w + r, 0, h, Math.PI / 2, Math.PI * 1.5);
     const geo = new THREE.ExtrudeGeometry(sh, { depth: L * s, bevelEnabled: false, curveSegments: 24 });
     geo.scale(s, s, 1); geo.rotateY(Math.PI / 2);        // extrude along +X, width along Z, height along Y
-    const m = new THREE.Mesh(geo, pvc(COL.cream)); m.castShadow = m.receiveShadow = true; g.add(m);
+    const m = new THREE.Mesh(geo, pvc(opts.sheath ?? COL.cream)); m.castShadow = m.receiveShadow = true; g.add(m);
+    if (opts.print) {                         // sheath print along the flat top: text copied from a real product photo only (opts.print)
+      const c = document.createElement('canvas'); c.width = 2048; c.height = 64; const x2 = c.getContext('2d');
+      x2.fillStyle = '#2f4fae'; x2.font = '600 40px "Noto Sans Thai", sans-serif'; x2.textBaseline = 'middle';
+      const rep = opts.print + '      '; let tx = 40; while (tx < c.width) { x2.fillText(rep, tx, 34); tx += x2.measureText(rep).width; }
+      const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(L * s * 0.96, 0.42 * s), new THREE.MeshPhysicalMaterial({ map: tex, transparent: true, roughness: 0.45, clearcoat: 0.25, depthWrite: false }));
+      pl.rotation.x = -Math.PI / 2; pl.position.set(L * s * 0.49, h * s + 0.002 * s, 0); g.add(pl);
+    }
     for (const [z, c] of [[-0.6, COL.brown], [0.6, COL.blue]]) { rod(0.5, 0, L + 1.2, pvc(c), 0, z); rod(0.3, 0, L + 2.6, cu, 0, z); }
     endX = L + 2.6; radius = 0.62;
   } else if (type === 'nyy') {                 // black outer sheath, insulation, stranded copper
